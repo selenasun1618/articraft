@@ -23,7 +23,6 @@ from agent.tools import build_initial_user_content as _build_initial_user_conten
 from agent.tools import resolve_image_path as _resolve_image_path
 from agent.tui.single_run import LLMWaitAwareStreamHandler
 from articraft.config import (
-    default_model_from_env,
     default_thinking_level_from_env,
     load_repo_env,
 )
@@ -79,7 +78,7 @@ def _resolve_model_and_provider(
     model_id = args.model
     provider = args.provider
     if model_id is None and provider is None:
-        model_id = default_model_from_env()
+        provider = "codex-cli"
     if provider is None:
         provider = infer_provider_from_model_id(model_id)
         if provider is None:

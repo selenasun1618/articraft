@@ -71,8 +71,14 @@ def _storage_forward_args(args: argparse.Namespace) -> list[str]:
 
 
 def _model_and_provider(args: argparse.Namespace) -> tuple[str | None, str | None]:
-    model = args.model or str(default_model_from_env())
-    provider = args.provider
+    provider = args.provider or "codex-cli"
+    model = args.model
+    if model is None:
+        model = (
+            os.getenv("ARTICRAFT_CODEX_MODEL")
+            if provider == "codex-cli"
+            else str(default_model_from_env())
+        )
     return model, provider
 
 
@@ -429,7 +435,7 @@ def _build_parser() -> argparse.ArgumentParser:
     _add_repo_root(status)
     status.set_defaults(func=_run_status)
 
-    generate = subparsers.add_parser("generate", help="Generate a local library record.")
+    generate = subparsers.add_parser("generate", help="Build a stock-verified LEGO assembly.")
     _add_repo_root(generate)
     generate.add_argument("prompt")
     _add_generation_options(generate)
@@ -527,7 +533,6 @@ def _build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
-    _print_superseded_notice()
     parser = _build_parser()
     args = parser.parse_args(argv)
     load_repo_env(args.repo_root)

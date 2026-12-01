@@ -59,11 +59,13 @@ class ToolResult:
         error: Optional[str] = None,
         compilation: Optional[dict] = None,
         tool_call_id: Optional[str] = None,
+        image_path: Optional[str] = None,
     ):
         self.output = output
         self.error = error
         self.compilation = compilation
         self.tool_call_id = tool_call_id
+        self.image_path = image_path
 
     def is_success(self) -> bool:
         return self.error is None

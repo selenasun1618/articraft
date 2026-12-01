@@ -17,10 +17,12 @@ from agent.tools.base import (
 from agent.tools.compile_model import CompileModelTool
 from agent.tools.edit_code import ReplaceTool
 from agent.tools.find_examples import FindExamplesTool
+from agent.tools.lego import lego_tools
 from agent.tools.probe_model import ProbeModelTool
 from agent.tools.read_file import ReadFileTool
 from agent.tools.registry import ToolRegistry
 from agent.tools.write_code import WriteFileTool
+from articraft.lego.runtime import LegoRuntime
 from articraft.values import ProviderName, normalize_provider_name
 
 SUPPORTED_IMAGE_MIME_TYPES_BY_PROVIDER: dict[str, set[str]] = {
@@ -79,6 +81,7 @@ def build_tool_registry(
     *,
     sdk_package: str = "sdk",
     runtime_limits: BatchRuntimeLimits | None = None,
+    lego_runtime: LegoRuntime | None = None,
 ) -> ToolRegistry:
     provider_norm = normalize_provider_name(provider)
     package = normalize_sdk_package(sdk_package)
@@ -106,9 +109,14 @@ def build_tool_registry(
             CompileModelTool(),
             ProbeModelTool(sdk_package=package, runtime_limits=runtime_limits),
         ]
-    tools.append(
-        FindExamplesTool(sdk_package=package, include_paths=provider_norm is ProviderName.OPENAI)
-    )
+    if lego_runtime is not None:
+        tools.extend(lego_tools(lego_runtime))
+    else:
+        tools.append(
+            FindExamplesTool(
+                sdk_package=package, include_paths=provider_norm is ProviderName.OPENAI
+            )
+        )
     return ToolRegistry(tools)
 
 

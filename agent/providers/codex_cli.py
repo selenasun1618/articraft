@@ -450,6 +450,7 @@ async def _run_codex_exec(
             stdin=asyncio.subprocess.PIPE,
             stdout=asyncio.subprocess.PIPE,
             stderr=asyncio.subprocess.PIPE,
+            env={key: value for key, value in os.environ.items() if key != "BRICKOWL_API_KEY"},
         )
     except FileNotFoundError as exc:
         raise RuntimeError(
