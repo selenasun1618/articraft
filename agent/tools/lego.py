@@ -84,7 +84,7 @@ def lego_tools(runtime: LegoRuntime) -> list[BaseDeclarativeTool]:
     return [
         LegoTool(
             "lego_search",
-            "Search the local Rebrickable catalog for real parts.",
+            "Search the local Rebrickable catalog for parts with Studio connectivity files.",
             Search,
             runtime.search,
         ),

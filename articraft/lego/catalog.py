@@ -6,6 +6,8 @@ import json
 import re
 import sqlite3
 import tempfile
+from collections import defaultdict
+from collections.abc import Iterable, Iterator
 from contextlib import closing, contextmanager
 from dataclasses import dataclass
 from pathlib import Path
@@ -21,7 +23,7 @@ CATALOG_FILES = (
     "part_mappings",
     "color_mappings",
 )
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 SCHEMA = """
 CREATE TABLE metadata (signature TEXT NOT NULL);
@@ -49,29 +51,52 @@ CREATE INDEX color_mapping_lookup ON color_mappings (color, system);
 """
 
 
-def catalog_signature(directory: Path) -> str:
+def catalog_signature(directory: Path, studio_parts: Path) -> str:
     files = {}
-    for name in CATALOG_FILES:
+    sources = [directory / f"{name}.csv" for name in CATALOG_FILES]
+    for path in [*sources, studio_parts]:
         try:
-            stat = (directory / f"{name}.csv").stat()
+            stat = path.stat()
         except FileNotFoundError:
-            raise LegoError(
-                f"Rebrickable export is missing {directory / (name + '.csv')}"
-            ) from None
-        files[name] = (stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+            raise LegoError(f"LEGO catalog is missing {path}") from None
+        files[str(path)] = (stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
     return json.dumps([SCHEMA_VERSION, files], sort_keys=True)
 
 
-def csv_rows(directory: Path, name: str, *fields: str):
-    with (directory / f"{name}.csv").open(encoding="utf-8-sig", newline="") as source:
+def csv_rows(path: Path, *fields: str) -> Iterator[tuple[str, ...]]:
+    with path.open(encoding="utf-8-sig", newline="") as source:
         reader = csv.DictReader(source)
         if not set(fields).issubset(reader.fieldnames or ()):
-            raise LegoError(f"Unexpected columns in the Rebrickable {name}.csv export")
+            raise LegoError(f"Unexpected columns in {path}")
         for row in reader:
             yield tuple(row[field] for field in fields)
 
 
-def index_catalog(directory: Path, database: Path, signature: str) -> None:
+def part_mapping_rows(directory: Path) -> Iterator[tuple[str, str, str, bool]]:
+    for part, system, value, export in csv_rows(
+        directory / "part_mappings.csv", "part_num", "ext_system", "ext_id", "is_export_id"
+    ):
+        if value:
+            yield part, system, value, export.lower() == "true"
+
+
+def studio_catalog_parts(directory: Path, studio_parts: Path) -> set[str]:
+    ldraw_ids = {number.strip().lower() for (number,) in csv_rows(studio_parts, "ldraw_part_no")}
+    mappings: dict[str, list[tuple[str, bool]]] = defaultdict(list)
+    for part, system, value, export in part_mapping_rows(directory):
+        if system == "LD":
+            mappings[part.lower()].append((value, export))
+
+    parts = set()
+    for part, rows in mappings.items():
+        candidates = mapping_candidates(rows)
+        if len(candidates) == 1 and next(iter(candidates)).lower() in ldraw_ids:
+            parts.add(part)
+    return parts
+
+
+def index_catalog(directory: Path, studio_parts: Path, database: Path, signature: str) -> None:
+    parts = studio_catalog_parts(directory, studio_parts)
     database.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(
         dir=database.parent, suffix=".sqlite3", delete=False
@@ -82,17 +107,16 @@ def index_catalog(directory: Path, database: Path, signature: str) -> None:
             connection.executescript(SCHEMA)
             connection.executemany(
                 "INSERT INTO categories VALUES (?, ?)",
-                csv_rows(directory, "part_categories", "id", "name"),
+                csv_rows(directory / "part_categories.csv", "id", "name"),
             )
             connection.executemany(
                 "INSERT INTO parts VALUES (?, ?, ?, ?)",
-                csv_rows(
-                    directory,
-                    "parts",
-                    "part_num",
-                    "name",
-                    "part_cat_id",
-                    "part_material",
+                (
+                    row
+                    for row in csv_rows(
+                        directory / "parts.csv", "part_num", "name", "part_cat_id", "part_material"
+                    )
+                    if row[0].lower() in parts
                 ),
             )
             connection.executemany(
@@ -100,7 +124,7 @@ def index_catalog(directory: Path, database: Path, signature: str) -> None:
                 (
                     (color, name, rgb, transparent.casefold() in {"t", "true", "1"})
                     for color, name, rgb, transparent in csv_rows(
-                        directory, "colors", "id", "name", "rgb", "is_trans"
+                        directory / "colors.csv", "id", "name", "rgb", "is_trans"
                     )
                 ),
             )
@@ -113,36 +137,42 @@ def index_catalog(directory: Path, database: Path, signature: str) -> None:
                 (
                     (part, color, url or None)
                     for part, color, url in csv_rows(
-                        directory, "inventory_parts", "part_num", "color_id", "img_url"
+                        directory / "inventory_parts.csv", "part_num", "color_id", "img_url"
                     )
+                    if part.lower() in parts
                 ),
             )
             connection.executemany(
                 "INSERT OR IGNORE INTO part_colors VALUES (?, ?, NULL)",
-                csv_rows(directory, "elements", "part_num", "color_id"),
+                (
+                    row
+                    for row in csv_rows(directory / "elements.csv", "part_num", "color_id")
+                    if row[0].lower() in parts
+                ),
             )
-            for table, field in (
-                ("part_mappings", "part_num"),
-                ("color_mappings", "id"),
-            ):
-                connection.executemany(
-                    f"INSERT INTO {table} VALUES (?, ?, ?, ?)",
-                    (
-                        (key, system, value, export.lower() == "true")
-                        for key, system, value, export in csv_rows(
-                            directory,
-                            table,
-                            field,
-                            "ext_system",
-                            "ext_id",
-                            "is_export_id",
-                        )
-                        if value
-                    ),
-                )
+            connection.executemany(
+                "INSERT INTO part_mappings VALUES (?, ?, ?, ?)",
+                (row for row in part_mapping_rows(directory) if row[0].lower() in parts),
+            )
+            connection.executemany(
+                "INSERT INTO color_mappings VALUES (?, ?, ?, ?)",
+                (
+                    (color, system, value, export.lower() == "true")
+                    for color, system, value, export in csv_rows(
+                        directory / "color_mappings.csv",
+                        "id",
+                        "ext_system",
+                        "ext_id",
+                        "is_export_id",
+                    )
+                    if value
+                ),
+            )
             connection.execute("INSERT INTO metadata VALUES (?)", (signature,))
-        if catalog_signature(directory) != signature:
-            raise LegoError("The Rebrickable export changed while indexing. Run the command again.")
+        if catalog_signature(directory, studio_parts) != signature:
+            raise LegoError(
+                "The LEGO catalog sources changed while indexing. Run the command again."
+            )
         staging.replace(database)
     finally:
         staging.unlink(missing_ok=True)
@@ -209,7 +239,7 @@ class Catalog:
             (number,),
         ).fetchone()
         if row is None:
-            raise LegoError(f"Unknown Rebrickable part {number!r}")
+            raise LegoError(f"Unknown part {number!r} in the Studio-filtered LEGO catalog")
         return dict(row)
 
     def colors(self, number: str) -> list[PartColor]:
@@ -256,26 +286,30 @@ class Catalog:
         return mapping_id(rows, f"{system} color mapping for {color}")
 
 
-def mapping_id(rows, description: str) -> str:
+def mapping_candidates(rows: Iterable[tuple[str, bool]]) -> set[str]:
     rows = list(rows)
-    if not rows:
-        raise LegoError(f"Missing {description}")
-    candidates = {row["external_id"] for row in rows if row["export_id"]}
+    candidates = {value for value, export in rows if export}
+    return candidates or {value for value, _ in rows}
+
+
+def mapping_id(rows, description: str) -> str:
+    candidates = mapping_candidates((row["external_id"], row["export_id"]) for row in rows)
     if not candidates:
-        candidates = {row["external_id"] for row in rows}
+        raise LegoError(f"Missing {description}")
     if len(candidates) != 1:
         raise LegoError(f"Ambiguous {description}: {', '.join(sorted(candidates))}")
     return candidates.pop()
 
 
 @contextmanager
-def open_catalog(directory: Path, cache: Path):
+def open_catalog(directory: Path, cache: Path, studio_parts: Path) -> Iterator[Catalog]:
     directory = directory.resolve()
+    studio_parts = studio_parts.resolve()
     catalog_id = hashlib.sha256(str(directory).encode()).hexdigest()[:12]
     database = cache / f"catalog-{catalog_id}.sqlite3"
-    signature = catalog_signature(directory)
+    signature = catalog_signature(directory, studio_parts)
     if not index_is_current(database, signature):
-        index_catalog(directory, database, signature)
+        index_catalog(directory, studio_parts, database, signature)
     with closing(sqlite3.connect(database)) as connection:
         connection.row_factory = sqlite3.Row
         yield Catalog(connection, cache)

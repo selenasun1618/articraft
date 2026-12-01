@@ -15,7 +15,9 @@ Set `ARTICRAFT_CODEX_MODEL` to a model available in your Codex CLI and `BRICKOWL
 
 Enable **Wishlist/Collection View/Edit** on the key to use the viewer’s **Buy on Brick Owl** button. Articraft creates a private wishlist in the account that owns the key and opens it in your browser.
 
-Place the [Rebrickable CSV export](https://rebrickable.com/downloads/) in `data/lego/rebrickable_catalog/` and the [LDraw parts library ZIP](https://library.ldraw.org/updates) at `data/lego/ldraw-complete.zip`. These paths follow the configured Articraft data root. `ARTICRAFT_LEGO_CATALOG_DIR` and `ARTICRAFT_LEGO_LDRAW_LIBRARY` override them. Articraft indexes the catalog on first use and rebuilds the index when its CSVs change.
+Place the [Rebrickable CSV export](https://rebrickable.com/downloads/) in `data/lego/rebrickable_catalog/` and the [LDraw parts library ZIP](https://library.ldraw.org/updates) at `data/lego/ldraw-complete.zip`. `ARTICRAFT_LEGO_CATALOG_DIR` and `ARTICRAFT_LEGO_LDRAW_LIBRARY` override those paths.
+
+Keep `studio_connectivity_parts.csv` in the `lego/` directory under your Articraft data root. Articraft indexes Rebrickable parts whose mesh LDraw ID appears in this list. It rebuilds the index whenever the Rebrickable export or Studio list changes. [Studio connectivity CSV](https://github.com/selenasun1618/articraft/blob/main/data/lego/studio_connectivity_parts.csv)
 
 ## Build a model
 

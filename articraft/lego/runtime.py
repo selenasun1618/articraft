@@ -66,6 +66,7 @@ class LegoSettings:
     ldraw: Path
     cache: Path
     env_file: Path
+    studio_parts: Path
 
     @classmethod
     def from_root(cls, root: Path, data_root: Path) -> LegoSettings:
@@ -85,6 +86,7 @@ class LegoSettings:
             ),
             cache=data_root / "cache" / "lego",
             env_file=env_file,
+            studio_parts=data_root / "lego" / "studio_connectivity_parts.csv",
         )
 
 
@@ -154,7 +156,7 @@ class LegoRuntime:
         return report
 
     def catalog(self):
-        return open_catalog(self.settings.catalog, self.settings.cache)
+        return open_catalog(self.settings.catalog, self.settings.cache, self.settings.studio_parts)
 
     def search(self, query: str, category: str | None, limit: int) -> list[dict]:
         with self.catalog() as catalog:

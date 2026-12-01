@@ -18,7 +18,14 @@ from articraft.lego.runtime import LegoRuntime, LegoSettings, digest, write_json
 def lego_revision(tmp_path: Path) -> LegoRuntime:
     model_file = tmp_path / "model.py"
     model_file.write_text("# example compiled source\n")
-    runtime = LegoRuntime(LegoSettings(tmp_path, tmp_path, tmp_path, tmp_path / ".env"), model_file)
+    settings = LegoSettings(
+        catalog=tmp_path / "catalog",
+        ldraw=tmp_path / "ldraw",
+        cache=tmp_path / "cache",
+        env_file=tmp_path / ".env",
+        studio_parts=tmp_path / "studio_connectivity_parts.csv",
+    )
+    runtime = LegoRuntime(settings, model_file)
     name = "lego-3001-c4-abcdef12"
     data = b"v 0 0 0\nv 0.008 0 0\nv 0 0.008 0.008\nf 1 2 3\n"
     runtime.inputs.mkdir()
@@ -44,6 +51,48 @@ def lego_revision(tmp_path: Path) -> LegoRuntime:
     </robot>"""
     runtime.bind_compile(urdf, digest(model_file.read_bytes()))
     return runtime
+
+
+def test_lego_catalog_filters_by_mesh_ldraw_id_and_reindexes(lego_revision: LegoRuntime):
+    settings = lego_revision.settings
+    settings.catalog.mkdir()
+    files = {
+        "part_categories": "id,name\n1,Bricks\n",
+        "parts": (
+            "part_num,name,part_cat_id,part_material\n"
+            "alias,Alias Brick,1,Plastic\n"
+            "other,Other Brick,1,Plastic\n"
+            "0001a,Unmapped Brick,1,Plastic\n"
+        ),
+        "colors": "id,name,rgb,is_trans\n4,Red,FF0000,f\n",
+        "inventory_parts": "part_num,color_id,img_url\nalias,4,\nother,4,\n0001a,4,\n",
+        "elements": "part_num,color_id\n",
+        "part_mappings": (
+            "part_num,ext_system,ext_id,is_export_id\n"
+            "alias,LD,0001A,True\n"
+            "alias,BO,123,True\n"
+            "other,LD,0001A,False\n"
+            "other,LD,0002,True\n"
+            "0001a,BL,0001a,True\n"
+        ),
+        "color_mappings": "id,ext_system,ext_id,is_export_id\n4,BO,5,True\n",
+    }
+    for name, contents in files.items():
+        (settings.catalog / f"{name}.csv").write_text(contents, encoding="utf-8")
+    settings.studio_parts.write_text("ldraw_part_no\n0001a\n", encoding="utf-8")
+
+    assert [row["part"] for row in lego_revision.search("brick", None, 10)] == ["alias"]
+    assert lego_revision.part("alias", 4)["colors"][0]["name"] == "Red"
+    with lego_revision.catalog() as catalog:
+        assert catalog.part_id("alias", "LD") == "0001A"
+        assert catalog.part_id("alias", "BO") == "123"
+    with pytest.raises(LegoError, match="Studio-filtered LEGO catalog"):
+        lego_revision.prepare("other", 4)
+
+    settings.studio_parts.write_text("ldraw_part_no\n0002\n", encoding="utf-8")
+    assert [row["part"] for row in lego_revision.search("brick", None, 10)] == ["other"]
+    with pytest.raises(LegoError, match="Studio-filtered LEGO catalog"):
+        lego_revision.part("alias", None)
 
 
 def test_audit_requires_latest_render_and_rejects_edits(lego_revision: LegoRuntime, monkeypatch):
