@@ -606,6 +606,10 @@ def write_success_record(
     storage_repo.write_text(context.record_prompt_path, prompt_text)
     storage_repo.write_text(context.record_model_path, final_code)
     storage_repo.write_text(context.record_urdf_path, persisted_urdf_xml)
+    from articraft.lego.runtime import copy_lego_inputs
+
+    copy_lego_inputs(context.staging_dir / "inputs", context.record_inputs_dir)
+    _replace_tree_from_source(context.staging_dir / "lego", context.record_revision_dir / "lego")
     system_prompt_sha = _ensure_shared_system_prompt(storage_repo, system_prompt_path)
 
     for stale_file in ("model.urdf", "compile_report.json"):

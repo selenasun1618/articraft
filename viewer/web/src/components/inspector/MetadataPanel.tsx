@@ -183,6 +183,7 @@ function HistoryPanel({
 export function MetadataPanel(): JSX.Element {
   const { bootstrap, selectedRecordId, selectedRecordSummary, selection } = useViewer();
   const [compileReport, setCompileReport] = useState<Record<string, unknown> | null>(null);
+  const [stockAudit, setStockAudit] = useState<{ recordId: string; passed: boolean } | null>(null);
   const [cost, setCost] = useState<Record<string, unknown> | null>(null);
   const [traceText, setTraceText] = useState<string | null>(null);
   const [history, setHistory] = useState<RecordHistory | null>(null);
@@ -275,6 +276,16 @@ export function MetadataPanel(): JSX.Element {
           })
           .catch(() => {
             if (!cancelled) setCompileReport(null);
+          }),
+      );
+      promises.push(
+        fetchRecordFile(selectedRecordId, "lego/stock.json")
+          .then((text) => {
+            const audit = JSON.parse(text) as { passed?: unknown };
+            if (!cancelled) setStockAudit({ recordId: selectedRecordId, passed: audit.passed === true });
+          })
+          .catch(() => {
+            if (!cancelled) setStockAudit(null);
           }),
       );
     } else {
@@ -492,6 +503,29 @@ export function MetadataPanel(): JSX.Element {
             <p className="mt-2 text-[11px] text-[var(--text-secondary)]">{record.run_message}</p>
           ) : null}
         </section>
+
+        {stockAudit?.recordId === record.record_id && (
+          <section>
+            <SectionLabel>LEGO assembly</SectionLabel>
+            <Badge variant={stockAudit.passed ? "success" : "secondary"}>
+              {stockAudit.passed ? "U.S. stock verified" : "Stock unverified"}
+            </Badge>
+            <div className="mt-2 flex flex-wrap gap-3 text-[11px]">
+              {([ ["render.png", "Render"], ["bom.json", "Parts list"], ["stock.json", "Stock report"] ] as const)
+                .map(([filename, label]) => (
+                  <a
+                    key={filename}
+                    href={`/api/records/${encodeURIComponent(record.record_id)}/files/lego/${filename}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline underline-offset-2"
+                  >
+                    {label}
+                  </a>
+                ))}
+            </div>
+          </section>
+        )}
 
         {/* Metrics */}
         <section>

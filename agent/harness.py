@@ -27,6 +27,7 @@ from agent.prompts import (
 from agent.prompts import (
     normalize_sdk_package as _normalize_sdk_package,
 )
+from agent.prompts.loader import LEGO_PROMPT_PATH
 from agent.providers.anthropic import AnthropicLLM
 from agent.providers.base import ProviderClient
 from agent.providers.codex_cli import CodexCliLLM
@@ -52,6 +53,8 @@ from agent.tools.base import ToolResult
 from agent.traces import TraceWriter
 from agent.tui.single_run import SingleRunDisplay
 from agent.workspace_docs import build_virtual_workspace
+from articraft.lego.errors import LegoError
+from articraft.lego.runtime import LegoRuntime, digest
 from articraft.values import ProviderName
 from sdk._profiles import get_sdk_profile
 
@@ -202,10 +205,12 @@ class ArticraftAgent:
         openai_reasoning_summary: Optional[str] = "auto",
         max_cost_usd: float | None = None,
         runtime_limits: BatchRuntimeLimits | None = None,
+        lego_runtime: LegoRuntime | None = None,
     ):
         self.file_path = file_path
         self.sdk_package = _normalize_sdk_package(sdk_package)
         self.runtime_limits = runtime_limits
+        self.lego_runtime = lego_runtime
         self._seen_find_example_paths: set[str] = set()
         self.checkpoint_urdf_path = (
             Path(checkpoint_urdf_path).resolve() if checkpoint_urdf_path else None
@@ -260,6 +265,7 @@ class ArticraftAgent:
             provider_norm,
             sdk_package=self.sdk_package,
             runtime_limits=self.runtime_limits,
+            lego_runtime=lego_runtime,
         )
         self.on_turn_start = on_turn_start
         self.on_compaction_event = on_compaction_event
@@ -275,6 +281,8 @@ class ArticraftAgent:
             enabled=display_enabled,
         )
 
+        if lego_runtime is not None:
+            system_prompt_path = str(LEGO_PROMPT_PATH)
         (
             self.loaded_system_prompt_path,
             base_system_prompt,
@@ -396,7 +404,11 @@ class ArticraftAgent:
 
     def _mark_code_mutated(self, tool_name: str) -> None:
         loop = self._ensure_compile_feedback()
+        revision = loop._current_edit_revision
         loop.mark_code_mutated(tool_name)
+        lego = getattr(self, "lego_runtime", None)
+        if lego is not None and revision != loop._current_edit_revision:
+            lego.invalidate()
         self._sync_compile_feedback_legacy_attrs(loop)
 
     def _append_compile_required_reminder(self, conversation: list[dict]) -> None:
@@ -899,7 +911,14 @@ class ArticraftAgent:
                 if thought_signature:
                     tool_message["thought_signature"] = thought_signature
                 return result, tool_message
+            lego = getattr(self, "lego_runtime", None)
+            source_sha = digest(Path(self.file_path).read_bytes()) if lego is not None else None
+            if lego is not None and lego.source_sha and source_sha != lego.source_sha:
+                self._mark_code_mutated("write_file")
             result = await self._execute_compile_model(tool_call_id=tool_id)
+            report = self._ensure_compile_feedback().last_successful_report
+            if lego is not None and self._latest_code_is_fresh() and report and source_sha:
+                lego.bind_compile(report.urdf_xml, source_sha)
             tool_message = {
                 "role": "tool",
                 "tool_call_id": tool_id,
@@ -1132,6 +1151,23 @@ class ArticraftAgent:
         if not self._latest_code_is_fresh():
             self._append_compile_required_reminder(conversation)
         else:
+            lego = getattr(self, "lego_runtime", None)
+            if lego is not None:
+                try:
+                    audit = await asyncio.to_thread(lego.audit_assembly, for_completion=True)
+                    if not audit["passed"]:
+                        blocked = [row for row in audit["checks"] if row["status"] != "available"]
+                        raise LegoError("Live stock gate failed: " + json.dumps(blocked))
+                except (LegoError, OSError) as error:
+                    lego.last_blocker = str(error)
+                    entry = {"role": "user", "content": f"LEGO completion blocked. {error}"}
+                    conversation.append(entry)
+                    if self.trace_writer:
+                        self.trace_writer.write_message(entry)
+                    self.display.end_turn(success=False, error=str(error))
+                    return None
+                if self.trace_writer:
+                    self.trace_writer.write_event("lego_stock_gate", audit)
             if display_turn_override is not None:
                 self.display.current_turn = display_turn_override
             self.display.end_turn(success=True)
@@ -1457,6 +1493,21 @@ class ArticraftAgent:
                 conversation.append(tool_message)
                 if self.trace_writer:
                     self.trace_writer.write_message(tool_message)
+                if result.image_path:
+                    image_message = {
+                        "role": "user",
+                        "content": [
+                            {"type": "input_text", "text": f"Image from {func_name}."},
+                            {
+                                "type": "input_image",
+                                "image_path": result.image_path,
+                                "detail": "high",
+                            },
+                        ],
+                    }
+                    conversation.append(image_message)
+                    if self.trace_writer:
+                        self.trace_writer.write_message(image_message)
 
                 self.display.add_tool_call(
                     tool_name=func_name,
@@ -1503,6 +1554,9 @@ class ArticraftAgent:
             max_turn_message = (
                 "Agent hit max turns limit before `compile_model` succeeded on the latest revision"
             )
+        lego = getattr(self, "lego_runtime", None)
+        if lego is not None and lego.last_blocker:
+            max_turn_message += f". LEGO completion remains blocked: {lego.last_blocker}"
 
         return AgentResult(
             success=False,

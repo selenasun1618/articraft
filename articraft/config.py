@@ -35,6 +35,7 @@ SUPPORTED_ENV_KEYS = (
     "GOOGLE_APPLICATION_CREDENTIALS",
     "GOOGLE_CLOUD_LOCATION",
     "DEEPSEEK_API_KEY",
+    "ARTICRAFT_CODEX_MODEL",
 )
 
 
@@ -52,6 +53,8 @@ def load_repo_env(
     values = os.environ if environ is None else environ
     loaded_count = 0
     for key, value in dotenv_values(dotenv_path=dotenv_path).items():
+        if key == "BRICKOWL_API_KEY":
+            continue  # The stock client reads this directly in the host process.
         if value is None or not value.strip():
             continue
         current_value = values.get(key)

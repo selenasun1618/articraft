@@ -19,7 +19,6 @@ from agent.run_context import (
     _build_single_run_context,
     _default_model_id,
     _first_string,
-    _infer_provider_from_model_id,
     _optional_max_cost_usd,
     _optional_string,
     _resolve_runtime_record_author,
@@ -137,9 +136,9 @@ async def rerun_record_in_place(
         logger.error("%s", exc)
         return 1
 
-    model_id = _optional_string(model_id) or stored_model_id
+    model_id = _optional_string(model_id) or (stored_model_id if provider == "codex-cli" else None)
     thinking_level = _optional_string(thinking_level) or stored_thinking_level
-    provider = _infer_provider_from_model_id(model_id) or provider
+    provider = "codex-cli"
     selected_model_id = _default_model_id(
         provider=provider,
         model_id=model_id,

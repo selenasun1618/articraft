@@ -13,6 +13,7 @@ from agent.prompts import (
     OPENAI_DESIGNER_PROMPT_NAME,
 )
 from storage.identifiers import validate_record_id
+from storage.materialize import sha256_file
 from storage.repo import StorageRepo
 from storage.revisions import (
     active_cost_path,
@@ -86,6 +87,26 @@ class ViewerFileResolver:
         elif len(requested_path.parts) >= 2 and requested_path.parts[0] == "assets":
             root = self.repo.layout.record_materialization_dir(record_id).resolve()
             target = (root / requested_path).resolve()
+        elif requested_path.parts in {
+            ("lego", name) for name in ("render.png", "bom.json", "stock.json")
+        }:
+            record = self.repo.read_json(self.repo.layout.record_metadata_path(record_id))
+            if not isinstance(record, dict):
+                raise HTTPException(status_code=404, detail=f"Record not found: {record_id}")
+            root = self.repo.layout.record_revision_dir(
+                record_id, active_revision_id(self.repo, record_id, record=record)
+            ).resolve()
+            target = (root / requested_path).resolve()
+            bom = self.repo.read_json(root / "lego" / "bom.json")
+            model_path = root / "model.py"
+            if (
+                not isinstance(bom, dict)
+                or not model_path.is_file()
+                or (sha256_file(model_path) != bom.get("source_sha256"))
+            ):
+                raise HTTPException(
+                    status_code=404, detail="LEGO audit is unavailable for this revision"
+                )
         elif requested_path.parts in {
             ("prompt.txt",),
             ("model.py",),

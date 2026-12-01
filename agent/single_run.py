@@ -31,6 +31,7 @@ from agent.run_context import (
     _utc_now,
 )
 from agent.runtime_limits import BatchRuntimeLimits, local_work_slot
+from articraft.lego.runtime import LegoRuntime, LegoSettings, copy_lego_inputs
 from storage.models import RunRecord
 from storage.records import RecordStore
 from storage.repo import StorageRepo
@@ -363,6 +364,21 @@ async def execute_single_run(
 
     actual_model_id = selected_model_id
     try:
+        lego_options = {}
+        if agent_cls is ArticraftAgent:
+            lego = LegoRuntime(
+                LegoSettings.from_root(resolved_repo_root, storage_repo.layout.data_root),
+                resolved_context.script_path,
+            )
+            if revision_parent:
+                parent_inputs = (
+                    storage_repo.layout.record_revision_dir(
+                        revision_parent["record_id"], revision_parent["revision_id"]
+                    )
+                    / "inputs"
+                )
+                await asyncio.to_thread(copy_lego_inputs, parent_inputs, lego.inputs)
+            lego_options["lego_runtime"] = lego
         async with agent_cls(
             file_path=str(resolved_context.script_path),
             provider=provider,
@@ -381,6 +397,7 @@ async def execute_single_run(
             openai_reasoning_summary=openai_reasoning_summary,
             max_cost_usd=max_cost_usd,
             runtime_limits=runtime_limits,
+            **lego_options,
         ) as agent:
             logger.info("Using system prompt: %s", agent.loaded_system_prompt_path)
             loaded_system_prompt_path = Path(agent.loaded_system_prompt_path)

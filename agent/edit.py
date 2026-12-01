@@ -17,7 +17,6 @@ from agent.run_context import (
     _build_single_run_context,
     _default_model_id,
     _first_string,
-    _infer_provider_from_model_id,
     _optional_max_cost_usd,
     _optional_string,
     _resolve_runtime_record_author,
@@ -257,11 +256,9 @@ async def edit_record(
             message=str(exc),
         )
 
-    selected_model_override = _optional_string(model_id) or stored_model_id
-    selected_provider = (
-        _optional_string(provider)
-        or _infer_provider_from_model_id(selected_model_override)
-        or stored_provider
+    selected_provider = _optional_string(provider) or "codex-cli"
+    selected_model_override = _optional_string(model_id) or (
+        stored_model_id if selected_provider == stored_provider else None
     )
     selected_thinking = _optional_string(thinking_level) or stored_thinking_level
     selected_model_id = _default_model_id(

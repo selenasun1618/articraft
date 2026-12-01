@@ -18,6 +18,7 @@ from tests.helpers import FakeAgent
 @pytest.fixture
 def fake_agent(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(runner, "ArticraftAgent", FakeAgent)
+    monkeypatch.setenv("ARTICRAFT_CODEX_MODEL", "gpt-6.2-sol")
 
 
 def _active_revision_dir(record_dir: Path) -> Path:
@@ -629,6 +630,7 @@ def test_library_run_and_rerun_preserve_category_metadata(
     assert len(run_dirs) == 2
     latest_run_metadata = json.loads((run_dirs[-1] / "run.json").read_text(encoding="utf-8"))
     assert latest_run_metadata["status"] == "success"
+    assert latest_run_metadata["provider"] == "codex-cli"
     assert latest_run_metadata["run_mode"] == "library_single"
     assert not (run_dirs[-1] / "staging" / record_dir.name).exists()
 
