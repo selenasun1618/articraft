@@ -18,6 +18,7 @@ from tests.helpers import FakeAgent
 @pytest.fixture
 def fake_agent(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(runner, "ArticraftAgent", FakeAgent)
+    monkeypatch.setenv("ARTICRAFT_CODEX_MODEL", "gpt-6.2-sol")
 
 
 def _active_revision_dir(record_dir: Path) -> Path:
@@ -561,9 +562,7 @@ def test_successful_run_copies_only_referenced_mesh_assets(
 def test_library_run_and_rerun_preserve_category_metadata(
     fake_agent: None,
     tmp_path: Path,
-    monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    monkeypatch.setenv("ARTICRAFT_CODEX_MODEL", "gpt-6.2-sol")
     repo_root = tmp_path
     exit_code = asyncio.run(
         runner.run_from_input(
