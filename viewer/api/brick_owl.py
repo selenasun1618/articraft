@@ -2,13 +2,19 @@ from __future__ import annotations
 
 import re
 from collections import Counter, defaultdict
+from hashlib import sha256
+from threading import Lock
 from typing import Annotated, Any
+from urllib.parse import urlsplit
 
 from pydantic import BaseModel, Field
 
+from articraft.lego.errors import LegoError
+from articraft.lego.stock import BrickOwl
 from viewer.api.schemas import BrickOwlWishlistItem, RecordBrickOwlResponse
 
 _BOID = re.compile(r"[0-9]+-[0-9]+")
+_WISHLIST_LOCK = Lock()
 
 
 class _BomPart(BaseModel):
@@ -73,4 +79,113 @@ def build_brick_owl_wishlist(
 
     result.stock_verified = stock.get("passed") is True
     result.items = [BrickOwlWishlistItem(boid=boid, qty=str(qty)) for boid, qty in counts.items()]
+    return result
+
+
+def open_brick_owl_wishlist(
+    client: BrickOwl, record_id: str, title: str, wishlist: RecordBrickOwlResponse
+) -> str:
+    # Reuse the same private list for retries and repeated clicks on this build.
+    build_id = sha256(f"{record_id}:{wishlist.fingerprint}".encode()).hexdigest()[:12]
+    name = f"Articraft {title[:42].strip()} [{build_id}]"
+    required = {item.boid: int(item.qty) for item in wishlist.items}
+    with _WISHLIST_LOCK:
+        entry = _find_wishlist(client, name)
+        if entry is None:
+            _wishlist_request(client, "create_list", method="POST", name=name, public=0)
+            entry = _find_wishlist(client, name)
+        if entry is None or entry.get("public") is not False:
+            raise LegoError("Brick Owl did not return the private Articraft wishlist")
+
+        wishlist_id = entry.get("wishlist_id")
+        url = entry.get("url")
+        if (
+            not isinstance(wishlist_id, str)
+            or not wishlist_id.isascii()
+            or not wishlist_id.isdigit()
+        ):
+            raise LegoError("Brick Owl returned an invalid wishlist ID")
+        if not isinstance(url, str):
+            raise LegoError("Brick Owl did not return a wishlist URL")
+        target = urlsplit(url)
+        if (
+            target.scheme != "https"
+            or target.netloc not in {"www.brickowl.com", "brickowl.com"}
+            or not target.path.startswith("/wishlist/view/")
+        ):
+            raise LegoError("Brick Owl returned an invalid wishlist URL")
+
+        lots = _wishlist_lots(client, wishlist_id)
+        if lots.keys() - required.keys():
+            raise LegoError(
+                "The Articraft wishlist contains extra parts. Review the list on Brick Owl."
+            )
+        for boid in required.keys() - lots.keys():
+            part_id, color_id = boid.split("-", 1)
+            _wishlist_request(
+                client,
+                "create_lot",
+                method="POST",
+                wishlist_id=wishlist_id,
+                boid=part_id,
+                color_id=color_id,
+            )
+        if lots.keys() != required.keys():
+            lots = _wishlist_lots(client, wishlist_id)
+        if lots.keys() != required.keys():
+            raise LegoError("Brick Owl did not add every part to the wishlist. Try again.")
+
+        for boid, quantity in required.items():
+            lot_id, current_quantity = lots[boid]
+            if current_quantity != quantity:
+                _wishlist_request(
+                    client,
+                    "update",
+                    method="POST",
+                    wishlist_id=wishlist_id,
+                    lot_id=lot_id,
+                    minimum_quantity=quantity,
+                )
+        confirmed = _wishlist_lots(client, wishlist_id)
+        if {boid: qty for boid, (_, qty) in confirmed.items()} != required:
+            raise LegoError("Brick Owl did not save the requested quantities. Try again.")
+        return url
+
+
+def _wishlist_request(client: BrickOwl, path: str, **params: str | int) -> Any:
+    return client.request(f"wishlist/{path}", operation="wishlist", **params)
+
+
+def _wishlist_rows(payload: Any) -> list[dict]:
+    if not isinstance(payload, list) or any(not isinstance(item, dict) for item in payload):
+        raise LegoError("Brick Owl returned an unexpected wishlist response")
+    return payload
+
+
+def _find_wishlist(client: BrickOwl, name: str) -> dict | None:
+    return next(
+        (
+            entry
+            for entry in _wishlist_rows(_wishlist_request(client, "lists"))
+            if entry.get("name") == name
+        ),
+        None,
+    )
+
+
+def _wishlist_lots(client: BrickOwl, wishlist_id: str) -> dict[str, tuple[str, int]]:
+    rows = _wishlist_rows(_wishlist_request(client, "lots", wishlist_id=wishlist_id))
+    result = {}
+    for row in rows:
+        boid = str(row.get("boid", ""))
+        lot_id = str(row.get("lot_id", ""))
+        quantity = str(row.get("qty") or "0")
+        if (
+            not _BOID.fullmatch(boid)
+            or not lot_id.isdecimal()
+            or not quantity.isdecimal()
+            or boid in result
+        ):
+            raise LegoError("Brick Owl returned an invalid wishlist lot")
+        result[boid] = (lot_id, int(quantity))
     return result

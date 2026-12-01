@@ -90,6 +90,15 @@ class RecordBrickOwlResponse(BaseModel):
     unavailable_reason: str | None = None
 
 
+class RecordBrickOwlOpenRequest(BaseModel):
+    revision_id: str
+    fingerprint: str
+
+
+class RecordBrickOwlOpenResponse(BaseModel):
+    url: str
+
+
 class RecordBrowseFacetsResponse(BaseModel):
     models: list[str] = Field(default_factory=list)
     sdk_packages: list[str] = Field(default_factory=list)

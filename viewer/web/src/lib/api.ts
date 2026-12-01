@@ -103,6 +103,17 @@ export function fetchRecordBrickOwlWishlist(
   );
 }
 
+export function openRecordBrickOwlWishlist(
+  recordId: string,
+  { revision_id, fingerprint }: RecordBrickOwlWishlist,
+): Promise<{ url: string }> {
+  return fetchJson(`/api/records/${encodeURIComponent(recordId)}/lego/brick-owl`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ revision_id, fingerprint }),
+  });
+}
+
 type BrowseParams = {
   source: SourceFilter;
   query: string;

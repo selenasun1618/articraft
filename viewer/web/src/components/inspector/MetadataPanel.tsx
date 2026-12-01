@@ -9,6 +9,7 @@ import {
   fetchRecordTraceFile,
   fetchStagingFile,
   fetchStagingTraceFile,
+  openRecordBrickOwlWishlist,
   type RecordBrickOwlWishlist,
 } from "@/lib/api";
 import type { RecordHistory, RecordHistoryRevision, RecordSummary } from "@/lib/types";
@@ -43,21 +44,6 @@ function SectionLabel({ children }: { children: React.ReactNode }): JSX.Element 
   );
 }
 
-function submitBrickOwlWishlist(target: Document, items: RecordBrickOwlWishlist["items"]): void {
-  const form = target.createElement("form");
-  form.method = "post";
-  form.action = "https://www.brickowl.com/addtowishlist";
-
-  const data = target.createElement("input");
-  data.type = "hidden";
-  data.name = "data";
-  data.value = JSON.stringify({ items });
-  form.append(data);
-  target.body.append(form);
-  form.submit();
-  form.remove();
-}
-
 function LegoAssemblySection({ record }: { record: RecordSummary }): JSX.Element | null {
   const recordId = record.record_id;
   const { data: wishlist } = useQuery({
@@ -77,18 +63,14 @@ function LegoAssemblySection({ record }: { record: RecordSummary }): JSX.Element
     if (tab) {
       tab.opener = null;
       tab.document.title = "Opening Brick Owl";
-      tab.document.body.textContent = "Checking the Articraft parts list…";
+      tab.document.body.textContent = "Preparing your private Brick Owl wishlist…";
     }
 
     setOpening(true);
     setError(null);
     try {
-      const latest = await fetchRecordBrickOwlWishlist(recordId);
-      if (latest.revision_id !== current.revision_id || latest.fingerprint !== current.fingerprint) {
-        throw new Error("The LEGO assembly changed. Refresh the viewer and try again.");
-      }
-      if (latest.unavailable_reason) throw new Error(latest.unavailable_reason);
-      if (!tab?.closed) submitBrickOwlWishlist(tab?.document ?? document, latest.items);
+      const { url } = await openRecordBrickOwlWishlist(recordId, current);
+      if (!tab?.closed) (tab ?? window).location.replace(url);
     } catch (cause) {
       tab?.close();
       setError(cause instanceof Error ? cause.message : "Unable to open Brick Owl.");

@@ -13,6 +13,8 @@ uv run articraft init
 
 Set `ARTICRAFT_CODEX_MODEL` to a model available in your Codex CLI and `BRICKOWL_API_KEY` to your [Brick Owl API key](https://www.brickowl.com/user/api_keys) in `.env`.
 
+Enable **Wishlist/Collection View/Edit** on the key to use the viewer’s **Buy on Brick Owl** button. Articraft creates a private wishlist in the account that owns the key and opens it in your browser.
+
 Place the [Rebrickable CSV export](https://rebrickable.com/downloads/) in `data/lego/rebrickable_catalog/` and the [LDraw parts library ZIP](https://library.ldraw.org/updates) at `data/lego/ldraw-complete.zip`. These paths follow the configured Articraft data root. `ARTICRAFT_LEGO_CATALOG_DIR` and `ARTICRAFT_LEGO_LDRAW_LIBRARY` override them. Articraft indexes the catalog on first use and rebuilds the index when its CSVs change.
 
 ## Build a model

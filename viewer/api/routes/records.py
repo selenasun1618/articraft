@@ -4,8 +4,10 @@ import asyncio
 
 from fastapi import APIRouter, HTTPException, Query, Response
 
+from articraft.lego.errors import LegoError
+from articraft.lego.stock import BrickOwl
 from storage.identifiers import validate_record_id
-from viewer.api.brick_owl import build_brick_owl_wishlist
+from viewer.api.brick_owl import build_brick_owl_wishlist, open_brick_owl_wishlist
 from viewer.api.dependencies import FileResolverDep, ViewerStoreDep
 from viewer.api.file_manager import open_in_file_manager
 from viewer.api.schemas import (
@@ -13,6 +15,8 @@ from viewer.api.schemas import (
     DeleteStagingResponse,
     OpenRecordFolderResponse,
     OpenStagingFolderResponse,
+    RecordBrickOwlOpenRequest,
+    RecordBrickOwlOpenResponse,
     RecordBrickOwlResponse,
     RecordBrowseIdsResponse,
     RecordBrowseResponse,
@@ -55,15 +59,46 @@ async def record_history(record_id: str, store: ViewerStoreDep) -> RecordHistory
 def record_brick_owl_wishlist(
     record_id: str, resolver: FileResolverDep, response: Response
 ) -> RecordBrickOwlResponse:
+    response.headers["Cache-Control"] = "no-store"
+    return _record_brick_owl_wishlist(record_id, resolver)
+
+
+def _record_brick_owl_wishlist(record_id: str, resolver: FileResolverDep) -> RecordBrickOwlResponse:
     try:
         revision_id, bom, stock = resolver.read_record_lego_audit(record_id)
-        result = build_brick_owl_wishlist(revision_id, bom, stock)
+        return build_brick_owl_wishlist(revision_id, bom, stock)
     except ValueError as exc:
         raise HTTPException(
             status_code=422, detail="The LEGO audit is invalid for this revision"
         ) from exc
-    response.headers["Cache-Control"] = "no-store"
-    return result
+
+
+@router.post("/api/records/{record_id}/lego/brick-owl", response_model=RecordBrickOwlOpenResponse)
+def open_record_brick_owl_wishlist(
+    record_id: str,
+    selection: RecordBrickOwlOpenRequest,
+    resolver: FileResolverDep,
+    store: ViewerStoreDep,
+) -> RecordBrickOwlOpenResponse:
+    wishlist = _record_brick_owl_wishlist(record_id, resolver)
+    if (
+        selection.revision_id != wishlist.revision_id
+        or selection.fingerprint != wishlist.fingerprint
+    ):
+        raise HTTPException(
+            status_code=409, detail="The LEGO assembly changed. Refresh the viewer and try again."
+        )
+    if wishlist.unavailable_reason:
+        raise HTTPException(status_code=409, detail=wishlist.unavailable_reason)
+
+    record = store.search.load_record_summary(record_id)
+    title = record.title if record is not None else "LEGO build"
+    try:
+        client = BrickOwl(resolver.repo.root / ".env")
+        url = open_brick_owl_wishlist(client, record_id, title, wishlist)
+    except LegoError as exc:
+        raise HTTPException(status_code=502, detail=str(exc)) from exc
+    return RecordBrickOwlOpenResponse(url=url)
 
 
 @router.get("/api/records/browse", response_model=RecordBrowseResponse)

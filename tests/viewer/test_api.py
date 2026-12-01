@@ -10,6 +10,7 @@ from storage.materialize import sha256_file
 from storage.repo import StorageRepo
 from storage.revisions import INITIAL_REVISION_ID, revision_artifacts_payload
 from viewer.api.app import create_app
+from viewer.api.routes import records
 
 
 def _write_record(
@@ -172,6 +173,61 @@ def test_brick_owl_wishlist_rejects_incorrect_total(lego_wishlist_record) -> Non
     repo.write_json(bom_path, bom)
 
     assert client.get("/api/records/rec_lego/lego/brick-owl").status_code == 422
+
+
+def test_brick_owl_opens_private_wishlist_with_exact_quantities(
+    lego_wishlist_record, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    client, _, _ = lego_wishlist_record
+    wishlists: list[dict] = []
+    lots: dict[str, dict] = {}
+    writes: list[str] = []
+    url = "https://www.brickowl.com/wishlist/view/shopper/articraft-build"
+
+    class FakeBrickOwl:
+        def __init__(self, env_file: Path):
+            pass
+
+        def request(self, path: str, *, method: str = "GET", operation: str, **params):
+            if method == "POST":
+                writes.append(path)
+            match path:
+                case "wishlist/lists":
+                    return wishlists
+                case "wishlist/create_list":
+                    assert params["public"] == 0
+                    wishlists.append(
+                        {"name": params["name"], "url": url, "public": False, "wishlist_id": "42"}
+                    )
+                case "wishlist/lots":
+                    return list(lots.values())
+                case "wishlist/create_lot":
+                    boid = f"{params['boid']}-{params['color_id']}"
+                    lot_id = str(len(lots) + 1)
+                    lots[lot_id] = {"boid": boid, "qty": "1", "lot_id": lot_id}
+                case "wishlist/update":
+                    lots[params["lot_id"]]["qty"] = str(params["minimum_quantity"])
+                case _:
+                    pytest.fail(f"Unexpected Brick Owl request: {path}")
+
+    monkeypatch.setattr(records, "BrickOwl", FakeBrickOwl)
+    endpoint = "/api/records/rec_lego/lego/brick-owl"
+    selection = {"revision_id": INITIAL_REVISION_ID, "fingerprint": "assembly-1"}
+    stale = client.post(endpoint, json={**selection, "fingerprint": "previous-assembly"})
+    assert stale.status_code == 409
+    assert not writes
+
+    response = client.post(endpoint, json=selection)
+    assert response.status_code == 200
+    assert response.json() == {"url": url}
+    assert {lot["boid"]: int(lot["qty"]) for lot in lots.values()} == {
+        "771344-5": 4,
+        "771344-23": 2,
+    }
+
+    writes.clear()
+    assert client.post(endpoint, json=selection).json() == {"url": url}
+    assert not writes
 
 
 def test_bootstrap_and_browse_records_from_manifest(tmp_path: Path) -> None:

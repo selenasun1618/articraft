@@ -6,6 +6,7 @@ import re
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Any
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -15,7 +16,7 @@ from dotenv import dotenv_values
 from .catalog import Catalog
 from .errors import LegoError
 
-AVAILABILITY_URL = "https://api.brickowl.com/v1/catalog/availability"
+API_URL = "https://api.brickowl.com/v1"
 LOT_LIMIT = 300
 NEW = {"new", "news", "newc", "newi"}
 USED = {"used", "usedc", "usedi", "usedn", "usedg", "useda"}
@@ -56,36 +57,48 @@ class BrickOwl:
             raise LegoError(f"Set BRICKOWL_API_KEY in the environment or in {env_file}")
         self._opener = build_opener(NoRedirect())
 
-    def lots(self, boid: str) -> list[dict]:
-        query = urlencode(
-            {
-                "key": self._key,
-                "boid": boid,
-                "country": "US",
-                "store_country": "US",
-                "limit": LOT_LIMIT,
-            }
-        )
+    def request(
+        self, path: str, *, method: str = "GET", operation: str, **params: str | int
+    ) -> Any:
+        fields = urlencode({"key": self._key, **params})
+        url = f"{API_URL}/{path}"
         request = Request(
-            f"{AVAILABILITY_URL}?{query}",
+            f"{url}?{fields}" if method == "GET" else url,
+            data=fields.encode() if method == "POST" else None,
             headers={"Accept": "application/json", "User-Agent": "Articraft-LEGO/0.1"},
+            method=method,
         )
         try:
             with self._opener.open(request, timeout=20) as response:
-                payload = json.load(response)
+                body = response.read()
+                if not body:
+                    return None
+                payload = json.loads(body)
         except HTTPError as error:
             error.close()
             if error.code in (401, 403):
                 raise LegoError(
-                    "Brick Owl rejected the key or its availability permission"
+                    f"Brick Owl rejected the key or its {operation} permission"
                 ) from None
-            raise LegoError(f"Brick Owl availability request returned HTTP {error.code}") from None
+            raise LegoError(f"Brick Owl {operation} request returned HTTP {error.code}") from None
         except (ValueError, OSError):
             raise LegoError(
-                "Brick Owl availability request failed or returned unreadable JSON"
+                f"Brick Owl {operation} request failed or returned unreadable JSON"
             ) from None
+        if isinstance(payload, dict) and "error" in payload:
+            raise LegoError(f"Brick Owl rejected the {operation} request")
+        return payload
 
-        if isinstance(payload, dict) and "error" not in payload:
+    def lots(self, boid: str) -> list[dict]:
+        payload = self.request(
+            "catalog/availability",
+            operation="availability",
+            boid=boid,
+            country="US",
+            store_country="US",
+            limit=LOT_LIMIT,
+        )
+        if isinstance(payload, dict):
             payload = list(payload.values())
         if not isinstance(payload, list) or any(not isinstance(lot, dict) for lot in payload):
             raise LegoError("Brick Owl returned an unexpected availability response")
