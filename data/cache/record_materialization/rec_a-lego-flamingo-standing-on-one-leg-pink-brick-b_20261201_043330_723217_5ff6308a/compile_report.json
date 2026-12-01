@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "record_id": "rec_a-lego-flamingo-standing-on-one-leg-pink-brick-b_20261201_043330_723217_5ff6308a",
+  "status": "success",
+  "urdf_path": "model.urdf",
+  "warnings": [],
+  "checks_run": [
+    "compile_visual"
+  ],
+  "overlap_allowances": [],
+  "metrics": {
+    "compile_level": "visual",
+    "validation_level": "none",
+    "fingerprint_inputs": {
+      "model_py_sha256": "c720e64bca6fc9b97730f4624165d4381a56695586d5fdd676cb8db4f8ddd193",
+      "sdk_fingerprint": null
+    },
+    "materialization_fingerprint": "2d4d73388baebe26334989c3413ef16a610c1bad90c007ca7b742101e2aea461",
+    "model_py_mtime_ns": 1796099841852788871,
+    "model_py_size_bytes": 14643,
+    "materialization_status": "available",
+    "visual_mesh_bytes": 1869,
+    "visual_mesh_file_count": 3,
+    "compile_elapsed_seconds": 5.25087191700004
+  },
+  "signal_bundle": {
+    "status": "success",
+    "summary": "status=success failures=0 warnings=0 notes=0\nCompile passed cleanly.",
+    "signals": []
+  }
+}

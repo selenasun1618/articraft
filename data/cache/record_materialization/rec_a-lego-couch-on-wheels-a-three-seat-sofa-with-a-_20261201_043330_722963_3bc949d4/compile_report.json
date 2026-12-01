@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "record_id": "rec_a-lego-couch-on-wheels-a-three-seat-sofa-with-a-_20261201_043330_722963_3bc949d4",
+  "status": "success",
+  "urdf_path": "model.urdf",
+  "warnings": [],
+  "checks_run": [
+    "compile_visual"
+  ],
+  "overlap_allowances": [],
+  "metrics": {
+    "compile_level": "visual",
+    "validation_level": "none",
+    "fingerprint_inputs": {
+      "model_py_sha256": "7b080c33451d627a406fc43fba3a380e03c5d2ea1990e4f0bfcfffdec1884cf8",
+      "sdk_fingerprint": null
+    },
+    "materialization_fingerprint": "16823d3e190770ec3da66c86d6f430826c8b8fefca3a05469ca4b8fb25c326c8",
+    "model_py_mtime_ns": 1796099745870766385,
+    "model_py_size_bytes": 14298,
+    "materialization_status": "available",
+    "visual_mesh_bytes": 349,
+    "visual_mesh_file_count": 1,
+    "compile_elapsed_seconds": 0.007903333003923763
+  },
+  "signal_bundle": {
+    "status": "success",
+    "summary": "status=success failures=0 warnings=0 notes=0\nCompile passed cleanly.",
+    "signals": []
+  }
+}

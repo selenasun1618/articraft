@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "record_id": "rec_a-lego-oak-tree-a-brown-brick-trunk-branching-br_20261201_043330_723062_c6b4cca3",
+  "status": "success",
+  "urdf_path": "model.urdf",
+  "warnings": [],
+  "checks_run": [
+    "compile_visual"
+  ],
+  "overlap_allowances": [],
+  "metrics": {
+    "compile_level": "visual",
+    "validation_level": "none",
+    "fingerprint_inputs": {
+      "model_py_sha256": "34789a65a31055deee3506429df4c319962aadf5007b65f1942eb5aa3b212fd5",
+      "sdk_fingerprint": null
+    },
+    "materialization_fingerprint": "160889bbd52e0ba8d0899ab6f97340b3ecc2333ecf78f45164d1c739d53bbe77",
+    "model_py_mtime_ns": 1796099758618712951,
+    "model_py_size_bytes": 13041,
+    "materialization_status": "available",
+    "visual_mesh_bytes": 248,
+    "visual_mesh_file_count": 1,
+    "compile_elapsed_seconds": 0.00890129100298509
+  },
+  "signal_bundle": {
+    "status": "success",
+    "summary": "status=success failures=0 warnings=0 notes=0\nCompile passed cleanly.",
+    "signals": []
+  }
+}

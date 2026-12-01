@@ -212,8 +212,6 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
-# External Articraft dataset roots are not tracked in this code repository.
-data/
 performance/results/
 
 # Viewer frontend dependencies/build output

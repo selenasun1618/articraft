@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "record_id": "rec_a-lego-oak-tree-a-brown-brick-trunk-branching-br_20261201_043330_723062_c6b4cca3",
+  "revision_id": "rev_000001",
+  "created_at": "2026-12-01T04:33:30Z",
+  "prompt_kind": "single_prompt",
+  "prompt_sha256": "45fdf4fe1f9ffaf52e19707a1c9485d964154f954be01a005229ed77629d3b61",
+  "source": {
+    "run_id": "run_20261201_043330_723062_c6b4cca3",
+    "prompt_index": null
+  },
+  "generation": {
+    "provider": "openai",
+    "model_id": "gpt-5.6-sol",
+    "thinking_level": "high",
+    "openai_transport": "http",
+    "openai_reasoning_summary": "auto",
+    "max_turns": 100,
+    "max_cost_usd": 5.0
+  },
+  "artifacts": {
+    "prompt_txt": "revisions/rev_000001/prompt.txt",
+    "prompt_series_json": null,
+    "model_py": "revisions/rev_000001/model.py",
+    "provenance_json": "revisions/rev_000001/provenance.json",
+    "cost_json": "revisions/rev_000001/cost.json",
+    "inputs_dir": "revisions/rev_000001/inputs",
+    "traces_dir": "revisions/rev_000001/traces"
+  },
+  "hashes": {
+    "prompt_sha256": "45fdf4fe1f9ffaf52e19707a1c9485d964154f954be01a005229ed77629d3b61",
+    "model_py_sha256": "34789a65a31055deee3506429df4c319962aadf5007b65f1942eb5aa3b212fd5"
+  },
+  "run_summary": {
+    "turn_count": 10,
+    "tool_call_count": 15,
+    "compile_attempt_count": 2,
+    "final_status": "success"
+  },
+  "parent": null,
+  "seed": null,
+  "inherited_inputs": []
+}

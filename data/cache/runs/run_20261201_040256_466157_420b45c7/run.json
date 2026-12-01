@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_id": "run_20261201_040256_466157_420b45c7",
+  "run_mode": "library_single",
+  "created_at": "2026-12-01T04:02:56Z",
+  "updated_at": "2026-12-01T04:03:03Z",
+  "provider": "openai",
+  "model_id": "gpt-5.6-sol",
+  "sdk_package": "sdk",
+  "status": "failed",
+  "category_slug": null,
+  "prompt_count": 1,
+  "results_file": "results.jsonl",
+  "settings_summary": {
+    "provider": "openai",
+    "model_id": "gpt-5.6-sol",
+    "thinking_level": "high",
+    "max_turns": 100,
+    "max_cost_usd": 5.0,
+    "system_prompt_path": "designer_system_prompt.txt",
+    "sdk_package": "sdk",
+    "openai_transport": "http",
+    "openai_reasoning_summary": "auto"
+  }
+}

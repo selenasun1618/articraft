@@ -1,0 +1,1156 @@
+<robot name="lego_flamingo">
+  <link name="body">
+    <visual name="base_plate">
+      <origin xyz="0 0 0.0016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0638 0.0478 0.0032" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_0_0">
+      <origin xyz="-0.028 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_0_1">
+      <origin xyz="-0.028 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_0_2">
+      <origin xyz="-0.028 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_0_3">
+      <origin xyz="-0.028 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_0_4">
+      <origin xyz="-0.028 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_0_5">
+      <origin xyz="-0.028 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_1_0">
+      <origin xyz="-0.02 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_1_1">
+      <origin xyz="-0.02 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_1_2">
+      <origin xyz="-0.02 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_1_3">
+      <origin xyz="-0.02 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_1_4">
+      <origin xyz="-0.02 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_1_5">
+      <origin xyz="-0.02 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_2_0">
+      <origin xyz="-0.012 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_2_1">
+      <origin xyz="-0.012 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_2_2">
+      <origin xyz="-0.012 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_2_3">
+      <origin xyz="-0.012 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_2_4">
+      <origin xyz="-0.012 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_2_5">
+      <origin xyz="-0.012 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_3_0">
+      <origin xyz="-0.004 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_3_1">
+      <origin xyz="-0.004 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_3_2">
+      <origin xyz="-0.004 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_3_3">
+      <origin xyz="-0.004 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_3_4">
+      <origin xyz="-0.004 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_3_5">
+      <origin xyz="-0.004 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_4_0">
+      <origin xyz="0.004 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_4_1">
+      <origin xyz="0.004 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_4_4">
+      <origin xyz="0.004 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_4_5">
+      <origin xyz="0.004 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_5_0">
+      <origin xyz="0.012 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_5_1">
+      <origin xyz="0.012 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_5_4">
+      <origin xyz="0.012 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_5_5">
+      <origin xyz="0.012 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_6_0">
+      <origin xyz="0.02 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_6_1">
+      <origin xyz="0.02 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_6_2">
+      <origin xyz="0.02 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_6_3">
+      <origin xyz="0.02 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_6_4">
+      <origin xyz="0.02 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_6_5">
+      <origin xyz="0.02 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_7_0">
+      <origin xyz="0.028 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_7_1">
+      <origin xyz="0.028 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_7_2">
+      <origin xyz="0.028 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_7_3">
+      <origin xyz="0.028 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_7_4">
+      <origin xyz="0.028 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="base_stud_7_5">
+      <origin xyz="0.028 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="green_base_plastic">
+        <color rgba="0.1 0.55 0.2 1" />
+        </material>
+      </visual>
+    <visual name="support_foot">
+      <origin xyz="0.008 0 0.0048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0158 0.0078 0.0032" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="foot_exposed_stud">
+      <origin xyz="0.004 0 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_0">
+      <origin xyz="0.012 0 0.0112" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_1">
+      <origin xyz="0.012 0 0.0208" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_2">
+      <origin xyz="0.012 0 0.0304" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_3">
+      <origin xyz="0.012 0 0.04" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_4">
+      <origin xyz="0.012 0 0.0496" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_5">
+      <origin xyz="0.012 0 0.0592" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_6">
+      <origin xyz="0.012 0 0.0688" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_7">
+      <origin xyz="0.012 0 0.0784" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_8">
+      <origin xyz="0.012 0 0.088" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_9">
+      <origin xyz="0.012 0 0.0976" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_10">
+      <origin xyz="0.012 0 0.1072" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_11">
+      <origin xyz="0.012 0 0.1168" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="support_leg_round_12">
+      <origin xyz="0.012 0 0.1264" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="body_lower_brick">
+      <origin xyz="0.004 0 0.136" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0318 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="body_middle_brick">
+      <origin xyz="0 0 0.1456" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0478 0.0238 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="body_upper_brick">
+      <origin xyz="0 0 0.1552" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0398 0.0238 0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="body_top_plate">
+      <origin xyz="0.008 0 0.1616" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0318 0.0158 0.0032" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="body_top_stud_0_0">
+      <origin xyz="-0.004 -0.004 0.1641" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="body_top_stud_0_1">
+      <origin xyz="-0.004 0.004 0.1641" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="body_top_stud_1_0">
+      <origin xyz="0.004 -0.004 0.1641" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="body_top_stud_1_1">
+      <origin xyz="0.004 0.004 0.1641" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="tail_slope">
+      <origin xyz="-0.0359 0 0.155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/tail_slope.obj" />
+        </geometry>
+      <material name="coral_plastic">
+        <color rgba="1 0.32 0.32 1" />
+        </material>
+      </visual>
+    <visual name="raised_leg_upper_0">
+      <origin xyz="-0.012 0 0.1264" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_leg_upper_1">
+      <origin xyz="-0.012 0 0.1168" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_leg_upper_2">
+      <origin xyz="-0.012 0 0.1072" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_leg_bend_0">
+      <origin xyz="-0.0162 0 0.0982" rpy="0 0.785398 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.012" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_leg_bend_1">
+      <origin xyz="-0.0244 0 0.09" rpy="0 0.785398 0" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.012" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_foot_plate">
+      <origin xyz="-0.031 0 0.0848" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0158 0.0078 0.0032" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_foot_plate_stud_0_0">
+      <origin xyz="-0.035 0 0.0873" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="raised_foot_plate_stud_1_0">
+      <origin xyz="-0.027 0 0.0873" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="neck">
+    <visual name="neck_socket_plate">
+      <origin xyz="0 0 0.0016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0158 0.0158 0.0032" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_0">
+      <origin xyz="0 0 0.008" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_1">
+      <origin xyz="0 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_2">
+      <origin xyz="0.006 0 0.0272" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_3">
+      <origin xyz="0.012 0 0.0368" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_4">
+      <origin xyz="0.018 0 0.0464" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_5">
+      <origin xyz="0.018 0 0.056" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_6">
+      <origin xyz="0.012 0 0.0656" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_7">
+      <origin xyz="0.006 0 0.0752" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="neck_brick_8">
+      <origin xyz="0.006 0 0.0848" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0078 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick">
+      <origin xyz="0.014 0 0.0944" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0238 0.0158 0.0096" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick_stud_0_0">
+      <origin xyz="0.006 -0.004 0.1001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick_stud_0_1">
+      <origin xyz="0.006 0.004 0.1001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick_stud_1_0">
+      <origin xyz="0.014 -0.004 0.1001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick_stud_1_1">
+      <origin xyz="0.014 0.004 0.1001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick_stud_2_0">
+      <origin xyz="0.022 -0.004 0.1001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="head_brick_stud_2_1">
+      <origin xyz="0.022 0.004 0.1001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="eye_disc_a">
+      <origin xyz="0.018 0.0088 0.0948" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_plastic">
+        <color rgba="1 0.78 0.03 1" />
+        </material>
+      </visual>
+    <visual name="eye_pupil_a">
+      <origin xyz="0.018 0.0102 0.0948" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.00125" length="0.001" />
+        </geometry>
+      <material name="black_plastic">
+        <color rgba="0.015 0.018 0.022 1" />
+        </material>
+      </visual>
+    <visual name="eye_disc_b">
+      <origin xyz="0.018 -0.0088 0.0948" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_plastic">
+        <color rgba="1 0.78 0.03 1" />
+        </material>
+      </visual>
+    <visual name="eye_pupil_b">
+      <origin xyz="0.018 -0.0102 0.0948" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.00125" length="0.001" />
+        </geometry>
+      <material name="black_plastic">
+        <color rgba="0.015 0.018 0.022 1" />
+        </material>
+      </visual>
+    <visual name="beak_orange_slope">
+      <origin xyz="0.0379 0 0.0934" rpy="0 0 3.14159" />
+      <geometry>
+        <mesh filename="assets/meshes/beak_orange_slope.obj" />
+        </geometry>
+      <material name="orange_plastic">
+        <color rgba="1 0.42 0.03 1" />
+        </material>
+      </visual>
+    <visual name="beak_black_slope">
+      <origin xyz="0.0559 0 0.0884" rpy="0 0 3.14159" />
+      <geometry>
+        <mesh filename="assets/meshes/beak_black_slope.obj" />
+        </geometry>
+      <material name="black_plastic">
+        <color rgba="0.015 0.018 0.022 1" />
+        </material>
+      </visual>
+    <visual name="beak_hook_connector">
+      <origin xyz="0.0502 0 0.0904" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.006 0.004" />
+        </geometry>
+      <material name="black_plastic">
+        <color rgba="0.015 0.018 0.022 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="wing_0">
+    <visual name="hinge_round_brick">
+      <origin xyz="-0.004 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.0158" />
+        </geometry>
+      <material name="coral_plastic">
+        <color rgba="1 0.32 0.32 1" />
+        </material>
+      </visual>
+    <visual name="wing_panel">
+      <origin xyz="-0.004 0.0016 -0.008" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0318 0.0032 0.0158" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_lower_plate">
+      <origin xyz="-0.008 0.0016 -0.0198" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0238 0.0032 0.0078" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="wing_feather_plate">
+      <origin xyz="-0.016 0.0016 -0.0269" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0158 0.0032 0.0064" />
+        </geometry>
+      <material name="coral_plastic">
+        <color rgba="1 0.32 0.32 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_0_0">
+      <origin xyz="-0.016 0.0041 -0.012" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_0_1">
+      <origin xyz="-0.016 0.0041 -0.004" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_1_0">
+      <origin xyz="-0.008 0.0041 -0.012" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_1_1">
+      <origin xyz="-0.008 0.0041 -0.004" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_2_0">
+      <origin xyz="0 0.0041 -0.012" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_2_1">
+      <origin xyz="0 0.0041 -0.004" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_3_0">
+      <origin xyz="0.008 0.0041 -0.012" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_3_1">
+      <origin xyz="0.008 0.0041 -0.004" rpy="-1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="wing_1">
+    <visual name="hinge_round_brick">
+      <origin xyz="-0.004 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.0158" />
+        </geometry>
+      <material name="coral_plastic">
+        <color rgba="1 0.32 0.32 1" />
+        </material>
+      </visual>
+    <visual name="wing_panel">
+      <origin xyz="-0.004 -0.0016 -0.008" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0318 0.0032 0.0158" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_lower_plate">
+      <origin xyz="-0.008 -0.0016 -0.0198" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0238 0.0032 0.0078" />
+        </geometry>
+      <material name="bright_pink_plastic">
+        <color rgba="0.96 0.18 0.48 1" />
+        </material>
+      </visual>
+    <visual name="wing_feather_plate">
+      <origin xyz="-0.016 -0.0016 -0.0269" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0158 0.0032 0.0064" />
+        </geometry>
+      <material name="coral_plastic">
+        <color rgba="1 0.32 0.32 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_0_0">
+      <origin xyz="-0.016 -0.0041 -0.012" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_0_1">
+      <origin xyz="-0.016 -0.0041 -0.004" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_1_0">
+      <origin xyz="-0.008 -0.0041 -0.012" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_1_1">
+      <origin xyz="-0.008 -0.0041 -0.004" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_2_0">
+      <origin xyz="0 -0.0041 -0.012" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_2_1">
+      <origin xyz="0 -0.0041 -0.004" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_3_0">
+      <origin xyz="0.008 -0.0041 -0.012" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    <visual name="wing_stud_3_1">
+      <origin xyz="0.008 -0.0041 -0.004" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="light_pink_plastic">
+        <color rgba="1 0.42 0.63 1" />
+        </material>
+      </visual>
+    </link>
+  <joint name="neck_hinge" type="revolute">
+    <origin xyz="0.016 0 0.1632" rpy="0 0 0" />
+    <parent link="body" />
+    <child link="neck" />
+    <axis xyz="0 1 0" />
+    <limit effort="2" velocity="2" lower="-0.35" upper="0.55" />
+    </joint>
+  <joint name="wing_hinge_0" type="revolute">
+    <origin xyz="-0.004 0.0151 0.154" rpy="0 0 0" />
+    <parent link="body" />
+    <child link="wing_0" />
+    <axis xyz="1 0 0" />
+    <limit effort="1" velocity="2.5" lower="0" upper="1.05" />
+    </joint>
+  <joint name="wing_hinge_1" type="revolute">
+    <origin xyz="-0.004 -0.0151 0.154" rpy="0 0 0" />
+    <parent link="body" />
+    <child link="wing_1" />
+    <axis xyz="-1 0 0" />
+    <limit effort="1" velocity="2.5" lower="0" upper="1.05" />
+    </joint>
+  </robot>

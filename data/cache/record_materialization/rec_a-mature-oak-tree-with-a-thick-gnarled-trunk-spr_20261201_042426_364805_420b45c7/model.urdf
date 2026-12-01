@@ -1,0 +1,163 @@
+<robot name="mature_oak_tree">
+  <material name="oak_bark">
+    <color rgba="0.24 0.14 0.075 1" />
+    </material>
+  <material name="oak_bark_light">
+    <color rgba="0.31 0.19 0.095 1" />
+    </material>
+  <material name="leaf_deep">
+    <color rgba="0.105 0.29 0.075 1" />
+    </material>
+  <material name="leaf_mid">
+    <color rgba="0.16 0.39 0.095 1" />
+    </material>
+  <material name="leaf_sunlit">
+    <color rgba="0.25 0.47 0.11 1" />
+    </material>
+  <link name="trunk">
+    <visual name="trunk_wood">
+      <geometry>
+        <mesh filename="assets/meshes/gnarled_trunk.obj" />
+        </geometry>
+      <material name="oak_bark" />
+      </visual>
+    <visual name="upper_crown">
+      <geometry>
+        <mesh filename="assets/meshes/upper_crown.obj" />
+        </geometry>
+      <material name="leaf_deep" />
+      </visual>
+    </link>
+  <link name="branch_0">
+    <visual name="branch_wood">
+      <geometry>
+        <mesh filename="assets/meshes/branch_0_wood.obj" />
+        </geometry>
+      <material name="oak_bark" />
+      </visual>
+    <visual name="foliage">
+      <geometry>
+        <mesh filename="assets/meshes/branch_0_foliage.obj" />
+        </geometry>
+      <material name="leaf_mid" />
+      </visual>
+    </link>
+  <link name="branch_1">
+    <visual name="branch_wood">
+      <geometry>
+        <mesh filename="assets/meshes/branch_1_wood.obj" />
+        </geometry>
+      <material name="oak_bark_light" />
+      </visual>
+    <visual name="foliage">
+      <geometry>
+        <mesh filename="assets/meshes/branch_1_foliage.obj" />
+        </geometry>
+      <material name="leaf_sunlit" />
+      </visual>
+    </link>
+  <link name="branch_2">
+    <visual name="branch_wood">
+      <geometry>
+        <mesh filename="assets/meshes/branch_2_wood.obj" />
+        </geometry>
+      <material name="oak_bark" />
+      </visual>
+    <visual name="foliage">
+      <geometry>
+        <mesh filename="assets/meshes/branch_2_foliage.obj" />
+        </geometry>
+      <material name="leaf_deep" />
+      </visual>
+    </link>
+  <link name="branch_3">
+    <visual name="branch_wood">
+      <geometry>
+        <mesh filename="assets/meshes/branch_3_wood.obj" />
+        </geometry>
+      <material name="oak_bark_light" />
+      </visual>
+    <visual name="foliage">
+      <geometry>
+        <mesh filename="assets/meshes/branch_3_foliage.obj" />
+        </geometry>
+      <material name="leaf_mid" />
+      </visual>
+    </link>
+  <link name="branch_4">
+    <visual name="branch_wood">
+      <geometry>
+        <mesh filename="assets/meshes/branch_4_wood.obj" />
+        </geometry>
+      <material name="oak_bark" />
+      </visual>
+    <visual name="foliage">
+      <geometry>
+        <mesh filename="assets/meshes/branch_4_foliage.obj" />
+        </geometry>
+      <material name="leaf_sunlit" />
+      </visual>
+    </link>
+  <link name="branch_5">
+    <visual name="branch_wood">
+      <geometry>
+        <mesh filename="assets/meshes/branch_5_wood.obj" />
+        </geometry>
+      <material name="oak_bark_light" />
+      </visual>
+    <visual name="foliage">
+      <geometry>
+        <mesh filename="assets/meshes/branch_5_foliage.obj" />
+        </geometry>
+      <material name="leaf_deep" />
+      </visual>
+    </link>
+  <joint name="trunk_to_branch_0" type="revolute">
+    <origin xyz="0.748208 0.0789779 4.55" rpy="0 0 0.1" />
+    <parent link="trunk" />
+    <child link="branch_0" />
+    <axis xyz="0 1 0" />
+    <limit effort="1800" velocity="0.28" lower="-0.105" upper="0.105" />
+    <dynamics damping="85" friction="18" />
+    </joint>
+  <joint name="trunk_to_branch_1" type="revolute">
+    <origin xyz="0.201786 0.633871 5.25" rpy="0 0 1.1472" />
+    <parent link="trunk" />
+    <child link="branch_1" />
+    <axis xyz="0 1 0" />
+    <limit effort="1800" velocity="0.28" lower="-0.105" upper="0.105" />
+    <dynamics damping="85" friction="18" />
+    </joint>
+  <joint name="trunk_to_branch_2" type="revolute">
+    <origin xyz="-0.485881 0.499788 5.95" rpy="0 0 2.1944" />
+    <parent link="trunk" />
+    <child link="branch_2" />
+    <axis xyz="0 1 0" />
+    <limit effort="1800" velocity="0.28" lower="-0.105" upper="0.105" />
+    <dynamics damping="85" friction="18" />
+    </joint>
+  <joint name="trunk_to_branch_3" type="revolute">
+    <origin xyz="-0.685119 -0.124029 6.65" rpy="0 0 3.24159" />
+    <parent link="trunk" />
+    <child link="branch_3" />
+    <axis xyz="0 1 0" />
+    <limit effort="1800" velocity="0.28" lower="-0.105" upper="0.105" />
+    <dynamics damping="85" friction="18" />
+    </joint>
+  <joint name="trunk_to_branch_4" type="revolute">
+    <origin xyz="-0.310171 -0.59279 7.35" rpy="0 0 4.28879" />
+    <parent link="trunk" />
+    <child link="branch_4" />
+    <axis xyz="0 1 0" />
+    <limit effort="1800" velocity="0.28" lower="-0.105" upper="0.105" />
+    <dynamics damping="85" friction="18" />
+    </joint>
+  <joint name="trunk_to_branch_5" type="revolute">
+    <origin xyz="0.227181 -0.493938 8.05" rpy="0 0 5.33599" />
+    <parent link="trunk" />
+    <child link="branch_5" />
+    <axis xyz="0 1 0" />
+    <limit effort="1800" velocity="0.28" lower="-0.105" upper="0.105" />
+    <dynamics damping="85" friction="18" />
+    </joint>
+  </robot>

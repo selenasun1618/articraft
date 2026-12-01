@@ -1,0 +1,257 @@
+{
+  "model_id": "gpt-5.6-sol",
+  "total": {
+    "tokens": {
+      "prompt_tokens": 416794,
+      "cached_tokens": 378144,
+      "uncached_prompt_tokens": 38650,
+      "candidates_tokens": 15192,
+      "total_tokens": 431986
+    },
+    "costs_usd": {
+      "input_uncached": 0.24151375,
+      "input_cached": 0.189072,
+      "output": 0.45576,
+      "total": 0.88634575
+    }
+  },
+  "maintenance_total": {
+    "tokens": {
+      "prompt_tokens": 0,
+      "cached_tokens": 0,
+      "uncached_prompt_tokens": 0,
+      "candidates_tokens": 0,
+      "total_tokens": 0
+    },
+    "costs_usd": {
+      "input_uncached": 0.0,
+      "input_cached": 0.0,
+      "output": 0.0,
+      "total": 0.0
+    }
+  },
+  "all_in_total": {
+    "tokens": {
+      "prompt_tokens": 416794,
+      "cached_tokens": 378144,
+      "uncached_prompt_tokens": 38650,
+      "candidates_tokens": 15192,
+      "total_tokens": 431986
+    },
+    "costs_usd": {
+      "input_uncached": 0.24151375,
+      "input_cached": 0.189072,
+      "output": 0.45576,
+      "total": 0.88634575
+    }
+  },
+  "pricing": {
+    "input_uncached": 5.0,
+    "input_cached": 0.5,
+    "input_cache_write": 6.25,
+    "output": 30.0,
+    "prompt_tier_threshold_tokens": 272000,
+    "input_uncached_above_threshold": 10.0,
+    "input_cached_above_threshold": 1.0,
+    "input_cache_write_above_threshold": 12.5,
+    "output_above_threshold": 45.0
+  },
+  "turns": [
+    {
+      "tokens": {
+        "prompt_tokens": 12515,
+        "cached_tokens": 3464,
+        "uncached_prompt_tokens": 9051,
+        "candidates_tokens": 46,
+        "total_tokens": 12561
+      },
+      "costs_usd": {
+        "input_uncached": 0.056565,
+        "input_cached": 0.001732,
+        "output": 0.00138,
+        "total": 0.059677
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 12917,
+        "cached_tokens": 12512,
+        "uncached_prompt_tokens": 405,
+        "candidates_tokens": 162,
+        "total_tokens": 13079
+      },
+      "costs_usd": {
+        "input_uncached": 0.0025275,
+        "input_cached": 0.006256,
+        "output": 0.00486,
+        "total": 0.0136435
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 20207,
+        "cached_tokens": 12914,
+        "uncached_prompt_tokens": 7293,
+        "candidates_tokens": 1031,
+        "total_tokens": 21238
+      },
+      "costs_usd": {
+        "input_uncached": 0.0455775,
+        "input_cached": 0.006457,
+        "output": 0.03093,
+        "total": 0.0829645
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 26650,
+        "cached_tokens": 20204,
+        "uncached_prompt_tokens": 6446,
+        "candidates_tokens": 4701,
+        "total_tokens": 31351
+      },
+      "costs_usd": {
+        "input_uncached": 0.04028375,
+        "input_cached": 0.010102,
+        "output": 0.14103,
+        "total": 0.19141575
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 31389,
+        "cached_tokens": 26647,
+        "uncached_prompt_tokens": 4742,
+        "candidates_tokens": 5461,
+        "total_tokens": 36850
+      },
+      "costs_usd": {
+        "input_uncached": 0.02963375,
+        "input_cached": 0.0133235,
+        "output": 0.16383,
+        "total": 0.20678725
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 36888,
+        "cached_tokens": 31386,
+        "uncached_prompt_tokens": 5502,
+        "candidates_tokens": 73,
+        "total_tokens": 36961
+      },
+      "costs_usd": {
+        "input_uncached": 0.03438375,
+        "input_cached": 0.015693,
+        "output": 0.00219,
+        "total": 0.05226675
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 37193,
+        "cached_tokens": 36885,
+        "uncached_prompt_tokens": 308,
+        "candidates_tokens": 630,
+        "total_tokens": 37823
+      },
+      "costs_usd": {
+        "input_uncached": 0.00192125,
+        "input_cached": 0.0184425,
+        "output": 0.0189,
+        "total": 0.03926375
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 37861,
+        "cached_tokens": 37190,
+        "uncached_prompt_tokens": 671,
+        "candidates_tokens": 1504,
+        "total_tokens": 39365
+      },
+      "costs_usd": {
+        "input_uncached": 0.00419,
+        "input_cached": 0.018595,
+        "output": 0.04512,
+        "total": 0.067905
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 39403,
+        "cached_tokens": 37858,
+        "uncached_prompt_tokens": 1545,
+        "candidates_tokens": 22,
+        "total_tokens": 39425
+      },
+      "costs_usd": {
+        "input_uncached": 0.0096525,
+        "input_cached": 0.018929,
+        "output": 0.00066,
+        "total": 0.0292415
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 39657,
+        "cached_tokens": 39400,
+        "uncached_prompt_tokens": 257,
+        "candidates_tokens": 278,
+        "total_tokens": 39935
+      },
+      "costs_usd": {
+        "input_uncached": 0.0016025,
+        "input_cached": 0.0197,
+        "output": 0.00834,
+        "total": 0.0296425
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 39973,
+        "cached_tokens": 39654,
+        "uncached_prompt_tokens": 319,
+        "candidates_tokens": 23,
+        "total_tokens": 39996
+      },
+      "costs_usd": {
+        "input_uncached": 0.00199,
+        "input_cached": 0.019827,
+        "output": 0.00069,
+        "total": 0.022507
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 40063,
+        "cached_tokens": 39970,
+        "uncached_prompt_tokens": 93,
+        "candidates_tokens": 196,
+        "total_tokens": 40259
+      },
+      "costs_usd": {
+        "input_uncached": 0.0005775,
+        "input_cached": 0.019985,
+        "output": 0.00588,
+        "total": 0.0264425
+      }
+    },
+    {
+      "tokens": {
+        "prompt_tokens": 42078,
+        "cached_tokens": 40060,
+        "uncached_prompt_tokens": 2018,
+        "candidates_tokens": 1065,
+        "total_tokens": 43143
+      },
+      "costs_usd": {
+        "input_uncached": 0.01260875,
+        "input_cached": 0.02003,
+        "output": 0.03195,
+        "total": 0.06458875
+      }
+    }
+  ],
+  "maintenance_events": []
+}

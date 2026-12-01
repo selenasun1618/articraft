@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "record_id": "rec_a-mature-oak-tree-with-a-thick-gnarled-trunk-spr_20261201_042426_364805_420b45c7",
+  "created_at": "2026-12-01T04:24:26Z",
+  "updated_at": "2026-12-01T04:26:56Z",
+  "rating": null,
+  "secondary_rating": null,
+  "author": "selenasun1618",
+  "rated_by": null,
+  "secondary_rated_by": null,
+  "kind": "generated_model",
+  "prompt_kind": "single_prompt",
+  "category_slug": null,
+  "source": {
+    "run_id": "run_20261201_042426_364805_420b45c7",
+    "prompt_index": null
+  },
+  "sdk_package": "sdk",
+  "provider": "openai",
+  "model_id": "gpt-5.6-sol",
+  "label": "oak-tree",
+  "tags": [],
+  "category_title": null,
+  "display": {
+    "title": "oak-tree",
+    "prompt_preview": "A mature oak tree with a thick gnarled trunk, spreading branches, and a broad leafy canopy. Main branches attach to the trunk with revolute joints so they ca..."
+  },
+  "artifacts": {
+    "prompt_txt": "revisions/rev_000001/prompt.txt",
+    "prompt_series_json": null,
+    "model_py": "revisions/rev_000001/model.py",
+    "provenance_json": "revisions/rev_000001/provenance.json",
+    "cost_json": "revisions/rev_000001/cost.json",
+    "inputs_dir": "revisions/rev_000001/inputs",
+    "traces_dir": "revisions/rev_000001/traces"
+  },
+  "hashes": {
+    "prompt_sha256": "d85b654486037985b80283bb47f885704d3eee163073beaf7b84c9177464b54e",
+    "model_py_sha256": "1639ce620bc4866f65c5745b9bb7c3004ea074402d98549742ecc97145a2392c"
+  },
+  "active_revision_id": "rev_000001",
+  "lineage": {
+    "origin_record_id": "rec_a-mature-oak-tree-with-a-thick-gnarled-trunk-spr_20261201_042426_364805_420b45c7",
+    "parent_record_id": null,
+    "parent_revision_id": null,
+    "edit_mode": "root"
+  }
+}

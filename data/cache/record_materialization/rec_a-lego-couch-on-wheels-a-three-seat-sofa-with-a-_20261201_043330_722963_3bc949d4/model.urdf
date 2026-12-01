@@ -1,0 +1,4260 @@
+<robot name="lego_three_seat_caster_sofa">
+  <material name="lego_red">
+    <color rgba="0.86 0.025 0.035 1" />
+    </material>
+  <material name="lego_dark_red">
+    <color rgba="0.48 0.02 0.025 1" />
+    </material>
+  <material name="lego_blue">
+    <color rgba="0.02 0.22 0.72 1" />
+    </material>
+  <material name="lego_yellow">
+    <color rgba="1 0.72 0.02 1" />
+    </material>
+  <material name="lego_green">
+    <color rgba="0.02 0.55 0.18 1" />
+    </material>
+  <material name="lego_orange">
+    <color rgba="1 0.3 0.015 1" />
+    </material>
+  <material name="lego_light_gray">
+    <color rgba="0.66 0.68 0.7 1" />
+    </material>
+  <material name="lego_dark_gray">
+    <color rgba="0.18 0.2 0.22 1" />
+    </material>
+  <material name="lego_black">
+    <color rgba="0.018 0.022 0.025 1" />
+    </material>
+  <link name="sofa">
+    <visual name="underplate_0_0_1">
+      <origin xyz="-0.064 -0.028 0.0536" rpy="0 0 0" />
+      <geometry>
+        <box size="0.128 0.056 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="underplate_0_1_2">
+      <origin xyz="-0.064 0.028 0.0536" rpy="0 0 0" />
+      <geometry>
+        <box size="0.128 0.056 0.0032" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="underplate_1_0_3">
+      <origin xyz="0.064 -0.028 0.0536" rpy="0 0 0" />
+      <geometry>
+        <box size="0.128 0.056 0.0032" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="underplate_1_1_4">
+      <origin xyz="0.064 0.028 0.0536" rpy="0 0 0" />
+      <geometry>
+        <box size="0.128 0.056 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5">
+      <origin xyz="-0.096 -0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_0_0">
+      <origin xyz="-0.124 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_0_1">
+      <origin xyz="-0.124 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_1_0">
+      <origin xyz="-0.116 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_1_1">
+      <origin xyz="-0.116 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_2_0">
+      <origin xyz="-0.108 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_2_1">
+      <origin xyz="-0.108 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_3_0">
+      <origin xyz="-0.1 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_3_1">
+      <origin xyz="-0.1 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_4_0">
+      <origin xyz="-0.092 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_4_1">
+      <origin xyz="-0.092 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_5_0">
+      <origin xyz="-0.084 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_5_1">
+      <origin xyz="-0.084 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_6_0">
+      <origin xyz="-0.076 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_6_1">
+      <origin xyz="-0.076 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_7_0">
+      <origin xyz="-0.068 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_0_5_stud_7_1">
+      <origin xyz="-0.068 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="rear_rail_0_6">
+      <origin xyz="-0.096 0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7">
+      <origin xyz="-0.032 -0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_0_0">
+      <origin xyz="-0.06 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_0_1">
+      <origin xyz="-0.06 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_1_0">
+      <origin xyz="-0.052 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_1_1">
+      <origin xyz="-0.052 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_2_0">
+      <origin xyz="-0.044 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_2_1">
+      <origin xyz="-0.044 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_3_0">
+      <origin xyz="-0.036 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_3_1">
+      <origin xyz="-0.036 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_4_0">
+      <origin xyz="-0.028 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_4_1">
+      <origin xyz="-0.028 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_5_0">
+      <origin xyz="-0.02 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_5_1">
+      <origin xyz="-0.02 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_6_0">
+      <origin xyz="-0.012 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_6_1">
+      <origin xyz="-0.012 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_7_0">
+      <origin xyz="-0.004 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_1_7_stud_7_1">
+      <origin xyz="-0.004 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="rear_rail_1_8">
+      <origin xyz="-0.032 0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9">
+      <origin xyz="0.032 -0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_0_0">
+      <origin xyz="0.004 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_0_1">
+      <origin xyz="0.004 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_1_0">
+      <origin xyz="0.012 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_1_1">
+      <origin xyz="0.012 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_2_0">
+      <origin xyz="0.02 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_2_1">
+      <origin xyz="0.02 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_3_0">
+      <origin xyz="0.028 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_3_1">
+      <origin xyz="0.028 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_4_0">
+      <origin xyz="0.036 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_4_1">
+      <origin xyz="0.036 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_5_0">
+      <origin xyz="0.044 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_5_1">
+      <origin xyz="0.044 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_6_0">
+      <origin xyz="0.052 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_6_1">
+      <origin xyz="0.052 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_7_0">
+      <origin xyz="0.06 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_2_9_stud_7_1">
+      <origin xyz="0.06 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="rear_rail_2_10">
+      <origin xyz="0.032 0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11">
+      <origin xyz="0.096 -0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_0_0">
+      <origin xyz="0.068 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_0_1">
+      <origin xyz="0.068 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_1_0">
+      <origin xyz="0.076 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_1_1">
+      <origin xyz="0.076 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_2_0">
+      <origin xyz="0.084 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_2_1">
+      <origin xyz="0.084 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_3_0">
+      <origin xyz="0.092 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_3_1">
+      <origin xyz="0.092 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_4_0">
+      <origin xyz="0.1 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_4_1">
+      <origin xyz="0.1 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_5_0">
+      <origin xyz="0.108 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_5_1">
+      <origin xyz="0.108 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_6_0">
+      <origin xyz="0.116 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_6_1">
+      <origin xyz="0.116 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_7_0">
+      <origin xyz="0.124 -0.052 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="front_rail_3_11_stud_7_1">
+      <origin xyz="0.124 -0.044 0.0657" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="rear_rail_3_12">
+      <origin xyz="0.096 0.048 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="seat_deck_0_13">
+      <origin xyz="-0.048 -0.008 0.0664" rpy="0 0 0" />
+      <geometry>
+        <box size="0.096 0.064 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="seat_deck_1_14">
+      <origin xyz="0.048 -0.008 0.0664" rpy="0 0 0" />
+      <geometry>
+        <box size="0.096 0.064 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_deck_0_15">
+      <origin xyz="-0.048 0.04 0.0664" rpy="0 0 0" />
+      <geometry>
+        <box size="0.096 0.032 0.0032" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_deck_1_16">
+      <origin xyz="0.048 0.04 0.0664" rpy="0 0 0" />
+      <geometry>
+        <box size="0.096 0.032 0.0032" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="arm_deck_0_17">
+      <origin xyz="-0.112 0.008 0.0664" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.096 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="arm_deck_1_18">
+      <origin xyz="0.112 0.008 0.0664" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.096 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_front_slope">
+      <origin xyz="-0.064 -0.032 0.076" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/seat_cushion_slope.obj" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19">
+      <origin xyz="-0.064 -0.008 0.076" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.032 0.0096" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_0_0">
+      <origin xyz="-0.092 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_0_1">
+      <origin xyz="-0.092 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_0_2">
+      <origin xyz="-0.092 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_0_3">
+      <origin xyz="-0.092 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_1_0">
+      <origin xyz="-0.084 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_1_1">
+      <origin xyz="-0.084 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_1_2">
+      <origin xyz="-0.084 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_1_3">
+      <origin xyz="-0.084 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_2_0">
+      <origin xyz="-0.076 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_2_1">
+      <origin xyz="-0.076 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_2_2">
+      <origin xyz="-0.076 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_2_3">
+      <origin xyz="-0.076 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_3_0">
+      <origin xyz="-0.068 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_3_1">
+      <origin xyz="-0.068 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_3_2">
+      <origin xyz="-0.068 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_3_3">
+      <origin xyz="-0.068 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_4_0">
+      <origin xyz="-0.06 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_4_1">
+      <origin xyz="-0.06 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_4_2">
+      <origin xyz="-0.06 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_4_3">
+      <origin xyz="-0.06 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_5_0">
+      <origin xyz="-0.052 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_5_1">
+      <origin xyz="-0.052 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_5_2">
+      <origin xyz="-0.052 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_5_3">
+      <origin xyz="-0.052 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_6_0">
+      <origin xyz="-0.044 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_6_1">
+      <origin xyz="-0.044 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_6_2">
+      <origin xyz="-0.044 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_6_3">
+      <origin xyz="-0.044 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_7_0">
+      <origin xyz="-0.036 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_7_1">
+      <origin xyz="-0.036 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_7_2">
+      <origin xyz="-0.036 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_center_19_stud_7_3">
+      <origin xyz="-0.036 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_0_rear_slope">
+      <origin xyz="-0.064 0.016 0.076" rpy="0 0 3.14159" />
+      <geometry>
+        <mesh filename="assets/meshes/seat_cushion_slope.obj" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_front_slope">
+      <origin xyz="0 -0.032 0.076" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/seat_cushion_slope.obj" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20">
+      <origin xyz="0 -0.008 0.076" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.032 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_0_0">
+      <origin xyz="-0.028 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_0_1">
+      <origin xyz="-0.028 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_0_2">
+      <origin xyz="-0.028 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_0_3">
+      <origin xyz="-0.028 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_1_0">
+      <origin xyz="-0.02 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_1_1">
+      <origin xyz="-0.02 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_1_2">
+      <origin xyz="-0.02 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_1_3">
+      <origin xyz="-0.02 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_2_0">
+      <origin xyz="-0.012 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_2_1">
+      <origin xyz="-0.012 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_2_2">
+      <origin xyz="-0.012 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_2_3">
+      <origin xyz="-0.012 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_3_0">
+      <origin xyz="-0.004 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_3_1">
+      <origin xyz="-0.004 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_3_2">
+      <origin xyz="-0.004 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_3_3">
+      <origin xyz="-0.004 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_4_0">
+      <origin xyz="0.004 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_4_1">
+      <origin xyz="0.004 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_4_2">
+      <origin xyz="0.004 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_4_3">
+      <origin xyz="0.004 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_5_0">
+      <origin xyz="0.012 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_5_1">
+      <origin xyz="0.012 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_5_2">
+      <origin xyz="0.012 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_5_3">
+      <origin xyz="0.012 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_6_0">
+      <origin xyz="0.02 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_6_1">
+      <origin xyz="0.02 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_6_2">
+      <origin xyz="0.02 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_6_3">
+      <origin xyz="0.02 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_7_0">
+      <origin xyz="0.028 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_7_1">
+      <origin xyz="0.028 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_7_2">
+      <origin xyz="0.028 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_center_20_stud_7_3">
+      <origin xyz="0.028 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_1_rear_slope">
+      <origin xyz="0 0.016 0.076" rpy="0 0 3.14159" />
+      <geometry>
+        <mesh filename="assets/meshes/seat_cushion_slope.obj" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_front_slope">
+      <origin xyz="0.064 -0.032 0.076" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/seat_cushion_slope.obj" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21">
+      <origin xyz="0.064 -0.008 0.076" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.032 0.0096" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_0_0">
+      <origin xyz="0.036 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_0_1">
+      <origin xyz="0.036 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_0_2">
+      <origin xyz="0.036 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_0_3">
+      <origin xyz="0.036 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_1_0">
+      <origin xyz="0.044 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_1_1">
+      <origin xyz="0.044 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_1_2">
+      <origin xyz="0.044 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_1_3">
+      <origin xyz="0.044 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_2_0">
+      <origin xyz="0.052 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_2_1">
+      <origin xyz="0.052 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_2_2">
+      <origin xyz="0.052 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_2_3">
+      <origin xyz="0.052 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_3_0">
+      <origin xyz="0.06 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_3_1">
+      <origin xyz="0.06 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_3_2">
+      <origin xyz="0.06 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_3_3">
+      <origin xyz="0.06 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_4_0">
+      <origin xyz="0.068 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_4_1">
+      <origin xyz="0.068 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_4_2">
+      <origin xyz="0.068 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_4_3">
+      <origin xyz="0.068 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_5_0">
+      <origin xyz="0.076 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_5_1">
+      <origin xyz="0.076 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_5_2">
+      <origin xyz="0.076 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_5_3">
+      <origin xyz="0.076 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_6_0">
+      <origin xyz="0.084 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_6_1">
+      <origin xyz="0.084 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_6_2">
+      <origin xyz="0.084 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_6_3">
+      <origin xyz="0.084 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_7_0">
+      <origin xyz="0.092 -0.02 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_7_1">
+      <origin xyz="0.092 -0.012 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_7_2">
+      <origin xyz="0.092 -0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_center_21_stud_7_3">
+      <origin xyz="0.092 0.004 0.0817" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="seat_2_rear_slope">
+      <origin xyz="0.064 0.016 0.076" rpy="0 0 3.14159" />
+      <geometry>
+        <mesh filename="assets/meshes/seat_cushion_slope.obj" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_0_front_22">
+      <origin xyz="-0.112 -0.016 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_0_rear_23">
+      <origin xyz="-0.112 0.032 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_1_front_24">
+      <origin xyz="-0.112 -0.016 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_orange">
+        <color rgba="1 0.3 0.015 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_1_rear_25">
+      <origin xyz="-0.112 0.032 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_orange">
+        <color rgba="1 0.3 0.015 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_2_front_26">
+      <origin xyz="-0.112 -0.016 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_2_rear_27">
+      <origin xyz="-0.112 0.032 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28">
+      <origin xyz="-0.112 0.008 0.0984" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.096 0.0032" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_0">
+      <origin xyz="-0.124 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_1">
+      <origin xyz="-0.124 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_2">
+      <origin xyz="-0.124 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_3">
+      <origin xyz="-0.124 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_4">
+      <origin xyz="-0.124 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_5">
+      <origin xyz="-0.124 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_6">
+      <origin xyz="-0.124 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_7">
+      <origin xyz="-0.124 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_8">
+      <origin xyz="-0.124 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_9">
+      <origin xyz="-0.124 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_10">
+      <origin xyz="-0.124 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_0_11">
+      <origin xyz="-0.124 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_0">
+      <origin xyz="-0.116 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_1">
+      <origin xyz="-0.116 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_2">
+      <origin xyz="-0.116 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_3">
+      <origin xyz="-0.116 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_4">
+      <origin xyz="-0.116 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_5">
+      <origin xyz="-0.116 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_6">
+      <origin xyz="-0.116 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_7">
+      <origin xyz="-0.116 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_8">
+      <origin xyz="-0.116 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_9">
+      <origin xyz="-0.116 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_10">
+      <origin xyz="-0.116 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_1_11">
+      <origin xyz="-0.116 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_0">
+      <origin xyz="-0.108 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_1">
+      <origin xyz="-0.108 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_2">
+      <origin xyz="-0.108 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_3">
+      <origin xyz="-0.108 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_4">
+      <origin xyz="-0.108 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_5">
+      <origin xyz="-0.108 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_6">
+      <origin xyz="-0.108 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_7">
+      <origin xyz="-0.108 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_8">
+      <origin xyz="-0.108 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_9">
+      <origin xyz="-0.108 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_10">
+      <origin xyz="-0.108 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_2_11">
+      <origin xyz="-0.108 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_0">
+      <origin xyz="-0.1 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_1">
+      <origin xyz="-0.1 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_2">
+      <origin xyz="-0.1 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_3">
+      <origin xyz="-0.1 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_4">
+      <origin xyz="-0.1 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_5">
+      <origin xyz="-0.1 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_6">
+      <origin xyz="-0.1 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_7">
+      <origin xyz="-0.1 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_8">
+      <origin xyz="-0.1 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_9">
+      <origin xyz="-0.1 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_10">
+      <origin xyz="-0.1 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_0_cap_28_stud_3_11">
+      <origin xyz="-0.1 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_0_front_29">
+      <origin xyz="0.112 -0.016 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_0_rear_30">
+      <origin xyz="0.112 0.032 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_1_front_31">
+      <origin xyz="0.112 -0.016 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_orange">
+        <color rgba="1 0.3 0.015 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_1_rear_32">
+      <origin xyz="0.112 0.032 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_orange">
+        <color rgba="1 0.3 0.015 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_2_front_33">
+      <origin xyz="0.112 -0.016 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_2_rear_34">
+      <origin xyz="0.112 0.032 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.048 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35">
+      <origin xyz="0.112 0.008 0.0984" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.096 0.0032" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_0">
+      <origin xyz="0.1 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_1">
+      <origin xyz="0.1 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_2">
+      <origin xyz="0.1 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_3">
+      <origin xyz="0.1 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_4">
+      <origin xyz="0.1 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_5">
+      <origin xyz="0.1 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_6">
+      <origin xyz="0.1 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_7">
+      <origin xyz="0.1 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_8">
+      <origin xyz="0.1 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_9">
+      <origin xyz="0.1 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_10">
+      <origin xyz="0.1 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_0_11">
+      <origin xyz="0.1 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_0">
+      <origin xyz="0.108 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_1">
+      <origin xyz="0.108 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_2">
+      <origin xyz="0.108 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_3">
+      <origin xyz="0.108 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_4">
+      <origin xyz="0.108 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_5">
+      <origin xyz="0.108 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_6">
+      <origin xyz="0.108 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_7">
+      <origin xyz="0.108 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_8">
+      <origin xyz="0.108 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_9">
+      <origin xyz="0.108 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_10">
+      <origin xyz="0.108 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_1_11">
+      <origin xyz="0.108 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_0">
+      <origin xyz="0.116 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_1">
+      <origin xyz="0.116 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_2">
+      <origin xyz="0.116 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_3">
+      <origin xyz="0.116 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_4">
+      <origin xyz="0.116 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_5">
+      <origin xyz="0.116 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_6">
+      <origin xyz="0.116 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_7">
+      <origin xyz="0.116 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_8">
+      <origin xyz="0.116 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_9">
+      <origin xyz="0.116 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_10">
+      <origin xyz="0.116 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_2_11">
+      <origin xyz="0.116 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_0">
+      <origin xyz="0.124 -0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_1">
+      <origin xyz="0.124 -0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_2">
+      <origin xyz="0.124 -0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_3">
+      <origin xyz="0.124 -0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_4">
+      <origin xyz="0.124 -0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_5">
+      <origin xyz="0.124 0.004 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_6">
+      <origin xyz="0.124 0.012 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_7">
+      <origin xyz="0.124 0.02 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_8">
+      <origin xyz="0.124 0.028 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_9">
+      <origin xyz="0.124 0.036 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_10">
+      <origin xyz="0.124 0.044 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="arm_1_cap_35_stud_3_11">
+      <origin xyz="0.124 0.052 0.1009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_0_0_36">
+      <origin xyz="-0.064 0.048 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_0_1_37">
+      <origin xyz="0 0.048 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_0_2_38">
+      <origin xyz="0.064 0.048 0.0728" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_1_0_39">
+      <origin xyz="-0.064 0.048 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_1_1_40">
+      <origin xyz="0 0.048 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_1_2_41">
+      <origin xyz="0.064 0.048 0.0824" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_2_0_42">
+      <origin xyz="-0.064 0.048 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_2_1_43">
+      <origin xyz="0 0.048 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_2_2_44">
+      <origin xyz="0.064 0.048 0.092" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_3_0_45">
+      <origin xyz="-0.064 0.048 0.1016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_3_1_46">
+      <origin xyz="0 0.048 0.1016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_3_2_47">
+      <origin xyz="0.064 0.048 0.1016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_4_0_48">
+      <origin xyz="-0.064 0.048 0.1112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_4_1_49">
+      <origin xyz="0 0.048 0.1112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_4_2_50">
+      <origin xyz="0.064 0.048 0.1112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_5_0_51">
+      <origin xyz="-0.064 0.048 0.1208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_5_1_52">
+      <origin xyz="0 0.048 0.1208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_wall_5_2_53">
+      <origin xyz="0.064 0.048 0.1208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_dark_red">
+        <color rgba="0.48 0.02 0.025 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54">
+      <origin xyz="-0.064 0.048 0.1272" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_0_0">
+      <origin xyz="-0.092 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_0_1">
+      <origin xyz="-0.092 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_1_0">
+      <origin xyz="-0.084 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_1_1">
+      <origin xyz="-0.084 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_2_0">
+      <origin xyz="-0.076 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_2_1">
+      <origin xyz="-0.076 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_3_0">
+      <origin xyz="-0.068 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_3_1">
+      <origin xyz="-0.068 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_4_0">
+      <origin xyz="-0.06 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_4_1">
+      <origin xyz="-0.06 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_5_0">
+      <origin xyz="-0.052 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_5_1">
+      <origin xyz="-0.052 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_6_0">
+      <origin xyz="-0.044 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_6_1">
+      <origin xyz="-0.044 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_7_0">
+      <origin xyz="-0.036 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_0_54_stud_7_1">
+      <origin xyz="-0.036 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55">
+      <origin xyz="0 0.048 0.1272" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_0_0">
+      <origin xyz="-0.028 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_0_1">
+      <origin xyz="-0.028 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_1_0">
+      <origin xyz="-0.02 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_1_1">
+      <origin xyz="-0.02 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_2_0">
+      <origin xyz="-0.012 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_2_1">
+      <origin xyz="-0.012 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_3_0">
+      <origin xyz="-0.004 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_3_1">
+      <origin xyz="-0.004 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_4_0">
+      <origin xyz="0.004 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_4_1">
+      <origin xyz="0.004 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_5_0">
+      <origin xyz="0.012 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_5_1">
+      <origin xyz="0.012 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_6_0">
+      <origin xyz="0.02 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_6_1">
+      <origin xyz="0.02 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_7_0">
+      <origin xyz="0.028 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_1_55_stud_7_1">
+      <origin xyz="0.028 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56">
+      <origin xyz="0.064 0.048 0.1272" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0032" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_0_0">
+      <origin xyz="0.036 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_0_1">
+      <origin xyz="0.036 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_1_0">
+      <origin xyz="0.044 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_1_1">
+      <origin xyz="0.044 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_2_0">
+      <origin xyz="0.052 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_2_1">
+      <origin xyz="0.052 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_3_0">
+      <origin xyz="0.06 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_3_1">
+      <origin xyz="0.06 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_4_0">
+      <origin xyz="0.068 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_4_1">
+      <origin xyz="0.068 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_5_0">
+      <origin xyz="0.076 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_5_1">
+      <origin xyz="0.076 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_6_0">
+      <origin xyz="0.084 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_6_1">
+      <origin xyz="0.084 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_7_0">
+      <origin xyz="0.092 0.044 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_top_2_56_stud_7_1">
+      <origin xyz="0.092 0.052 0.1297" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_red">
+        <color rgba="0.86 0.025 0.035 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_0_57">
+      <origin xyz="-0.064 0.032 0.0856" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_1_58">
+      <origin xyz="-0.064 0.032 0.0952" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_2_59">
+      <origin xyz="-0.064 0.032 0.1048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_3_60">
+      <origin xyz="-0.064 0.032 0.1144" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61">
+      <origin xyz="-0.064 0.032 0.1208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0032" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_0_0">
+      <origin xyz="-0.092 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_0_1">
+      <origin xyz="-0.092 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_1_0">
+      <origin xyz="-0.084 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_1_1">
+      <origin xyz="-0.084 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_2_0">
+      <origin xyz="-0.076 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_2_1">
+      <origin xyz="-0.076 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_3_0">
+      <origin xyz="-0.068 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_3_1">
+      <origin xyz="-0.068 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_4_0">
+      <origin xyz="-0.06 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_4_1">
+      <origin xyz="-0.06 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_5_0">
+      <origin xyz="-0.052 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_5_1">
+      <origin xyz="-0.052 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_6_0">
+      <origin xyz="-0.044 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_6_1">
+      <origin xyz="-0.044 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_7_0">
+      <origin xyz="-0.036 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_0_cap_61_stud_7_1">
+      <origin xyz="-0.036 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_blue">
+        <color rgba="0.02 0.22 0.72 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_0_62">
+      <origin xyz="0 0.032 0.0856" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_1_63">
+      <origin xyz="0 0.032 0.0952" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_2_64">
+      <origin xyz="0 0.032 0.1048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_3_65">
+      <origin xyz="0 0.032 0.1144" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66">
+      <origin xyz="0 0.032 0.1208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0032" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_0_0">
+      <origin xyz="-0.028 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_0_1">
+      <origin xyz="-0.028 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_1_0">
+      <origin xyz="-0.02 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_1_1">
+      <origin xyz="-0.02 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_2_0">
+      <origin xyz="-0.012 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_2_1">
+      <origin xyz="-0.012 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_3_0">
+      <origin xyz="-0.004 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_3_1">
+      <origin xyz="-0.004 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_4_0">
+      <origin xyz="0.004 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_4_1">
+      <origin xyz="0.004 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_5_0">
+      <origin xyz="0.012 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_5_1">
+      <origin xyz="0.012 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_6_0">
+      <origin xyz="0.02 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_6_1">
+      <origin xyz="0.02 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_7_0">
+      <origin xyz="0.028 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_1_cap_66_stud_7_1">
+      <origin xyz="0.028 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_0_67">
+      <origin xyz="0.064 0.032 0.0856" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_1_68">
+      <origin xyz="0.064 0.032 0.0952" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_2_69">
+      <origin xyz="0.064 0.032 0.1048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_3_70">
+      <origin xyz="0.064 0.032 0.1144" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0096" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71">
+      <origin xyz="0.064 0.032 0.1208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.016 0.0032" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_0_0">
+      <origin xyz="0.036 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_0_1">
+      <origin xyz="0.036 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_1_0">
+      <origin xyz="0.044 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_1_1">
+      <origin xyz="0.044 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_2_0">
+      <origin xyz="0.052 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_2_1">
+      <origin xyz="0.052 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_3_0">
+      <origin xyz="0.06 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_3_1">
+      <origin xyz="0.06 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_4_0">
+      <origin xyz="0.068 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_4_1">
+      <origin xyz="0.068 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_5_0">
+      <origin xyz="0.076 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_5_1">
+      <origin xyz="0.076 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_6_0">
+      <origin xyz="0.084 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_6_1">
+      <origin xyz="0.084 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_7_0">
+      <origin xyz="0.092 0.028 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    <visual name="back_cushion_2_cap_71_stud_7_1">
+      <origin xyz="0.092 0.036 0.1233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="lego_green">
+        <color rgba="0.02 0.55 0.18 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="caster_0">
+    <visual name="swivel_plate">
+      <origin xyz="0 0 -0.0016" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="round_stem">
+      <origin xyz="0 0 -0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.0076" />
+        </geometry>
+      <material name="lego_dark_gray">
+        <color rgba="0.18 0.2 0.22 1" />
+        </material>
+      </visual>
+    <visual name="fork_cross_plate">
+      <origin xyz="0 0 -0.0124" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.008 0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_0">
+      <origin xyz="-0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_1">
+      <origin xyz="0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="wheel_0">
+    <visual name="round_wheel">
+      <origin xyz="0 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.012" />
+        </geometry>
+      <material name="lego_black">
+        <color rgba="0.018 0.022 0.025 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_0">
+      <origin xyz="-0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_1">
+      <origin xyz="0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="caster_1">
+    <visual name="swivel_plate">
+      <origin xyz="0 0 -0.0016" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="round_stem">
+      <origin xyz="0 0 -0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.0076" />
+        </geometry>
+      <material name="lego_dark_gray">
+        <color rgba="0.18 0.2 0.22 1" />
+        </material>
+      </visual>
+    <visual name="fork_cross_plate">
+      <origin xyz="0 0 -0.0124" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.008 0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_0">
+      <origin xyz="-0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_1">
+      <origin xyz="0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="wheel_1">
+    <visual name="round_wheel">
+      <origin xyz="0 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.012" />
+        </geometry>
+      <material name="lego_black">
+        <color rgba="0.018 0.022 0.025 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_0">
+      <origin xyz="-0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_1">
+      <origin xyz="0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="caster_2">
+    <visual name="swivel_plate">
+      <origin xyz="0 0 -0.0016" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="round_stem">
+      <origin xyz="0 0 -0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.0076" />
+        </geometry>
+      <material name="lego_dark_gray">
+        <color rgba="0.18 0.2 0.22 1" />
+        </material>
+      </visual>
+    <visual name="fork_cross_plate">
+      <origin xyz="0 0 -0.0124" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.008 0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_0">
+      <origin xyz="-0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_1">
+      <origin xyz="0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="wheel_2">
+    <visual name="round_wheel">
+      <origin xyz="0 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.012" />
+        </geometry>
+      <material name="lego_black">
+        <color rgba="0.018 0.022 0.025 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_0">
+      <origin xyz="-0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_1">
+      <origin xyz="0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="caster_3">
+    <visual name="swivel_plate">
+      <origin xyz="0 0 -0.0016" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="round_stem">
+      <origin xyz="0 0 -0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.0076" />
+        </geometry>
+      <material name="lego_dark_gray">
+        <color rgba="0.18 0.2 0.22 1" />
+        </material>
+      </visual>
+    <visual name="fork_cross_plate">
+      <origin xyz="0 0 -0.0124" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.008 0.0032" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_0">
+      <origin xyz="-0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    <visual name="fork_leg_1">
+      <origin xyz="0.0094 0 -0.0276" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0032 0.008 0.028" />
+        </geometry>
+      <material name="lego_light_gray">
+        <color rgba="0.66 0.68 0.7 1" />
+        </material>
+      </visual>
+    </link>
+  <link name="wheel_3">
+    <visual name="round_wheel">
+      <origin xyz="0 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.012" />
+        </geometry>
+      <material name="lego_black">
+        <color rgba="0.018 0.022 0.025 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_0">
+      <origin xyz="-0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    <visual name="hub_cap_1">
+      <origin xyz="0.0069 0 0" rpy="0 1.5708 0" />
+      <geometry>
+        <cylinder radius="0.0052" length="0.0018" />
+        </geometry>
+      <material name="lego_yellow">
+        <color rgba="1 0.72 0.02 1" />
+        </material>
+      </visual>
+    </link>
+  <joint name="swivel_0" type="revolute">
+    <origin xyz="-0.104 -0.04 0.052" rpy="0 0 0" />
+    <parent link="sofa" />
+    <child link="caster_0" />
+    <axis xyz="0 0 1" />
+    <limit effort="0.8" velocity="8" lower="-3.14159" upper="3.14159" />
+    <dynamics damping="0.01" friction="0.01" />
+    </joint>
+  <joint name="axle_0" type="continuous">
+    <origin xyz="0 0 -0.037" rpy="0 0 0" />
+    <parent link="caster_0" />
+    <child link="wheel_0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0.5" velocity="25" />
+    <dynamics damping="0.005" friction="0.004" />
+    </joint>
+  <joint name="swivel_1" type="revolute">
+    <origin xyz="0.104 -0.04 0.052" rpy="0 0 0" />
+    <parent link="sofa" />
+    <child link="caster_1" />
+    <axis xyz="0 0 1" />
+    <limit effort="0.8" velocity="8" lower="-3.14159" upper="3.14159" />
+    <dynamics damping="0.01" friction="0.01" />
+    </joint>
+  <joint name="axle_1" type="continuous">
+    <origin xyz="0 0 -0.037" rpy="0 0 0" />
+    <parent link="caster_1" />
+    <child link="wheel_1" />
+    <axis xyz="1 0 0" />
+    <limit effort="0.5" velocity="25" />
+    <dynamics damping="0.005" friction="0.004" />
+    </joint>
+  <joint name="swivel_2" type="revolute">
+    <origin xyz="-0.104 0.04 0.052" rpy="0 0 0" />
+    <parent link="sofa" />
+    <child link="caster_2" />
+    <axis xyz="0 0 1" />
+    <limit effort="0.8" velocity="8" lower="-3.14159" upper="3.14159" />
+    <dynamics damping="0.01" friction="0.01" />
+    </joint>
+  <joint name="axle_2" type="continuous">
+    <origin xyz="0 0 -0.037" rpy="0 0 0" />
+    <parent link="caster_2" />
+    <child link="wheel_2" />
+    <axis xyz="1 0 0" />
+    <limit effort="0.5" velocity="25" />
+    <dynamics damping="0.005" friction="0.004" />
+    </joint>
+  <joint name="swivel_3" type="revolute">
+    <origin xyz="0.104 0.04 0.052" rpy="0 0 0" />
+    <parent link="sofa" />
+    <child link="caster_3" />
+    <axis xyz="0 0 1" />
+    <limit effort="0.8" velocity="8" lower="-3.14159" upper="3.14159" />
+    <dynamics damping="0.01" friction="0.01" />
+    </joint>
+  <joint name="axle_3" type="continuous">
+    <origin xyz="0 0 -0.037" rpy="0 0 0" />
+    <parent link="caster_3" />
+    <child link="wheel_3" />
+    <axis xyz="1 0 0" />
+    <limit effort="0.5" velocity="25" />
+    <dynamics damping="0.005" friction="0.004" />
+    </joint>
+  </robot>

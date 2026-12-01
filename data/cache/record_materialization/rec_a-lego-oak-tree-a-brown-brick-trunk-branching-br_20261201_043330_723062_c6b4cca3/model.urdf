@@ -1,0 +1,4290 @@
+<robot name="lego_oak_tree">
+  <material name="base_green">
+    <color rgba="0.08 0.52 0.16 1" />
+    </material>
+  <material name="reddish_brown">
+    <color rgba="0.46 0.2 0.08 1" />
+    </material>
+  <material name="dark_brown">
+    <color rgba="0.24 0.1 0.045 1" />
+    </material>
+  <material name="bright_green">
+    <color rgba="0.12 0.66 0.2 1" />
+    </material>
+  <material name="dark_green">
+    <color rgba="0.02 0.34 0.12 1" />
+    </material>
+  <material name="yellow_green">
+    <color rgba="0.48 0.76 0.1 1" />
+    </material>
+  <link name="trunk">
+    <visual name="baseplate">
+      <origin xyz="0 0 0.0016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.128 0.128 0.0032" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_0">
+      <origin xyz="-0.06 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_1">
+      <origin xyz="-0.06 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_2">
+      <origin xyz="-0.06 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_3">
+      <origin xyz="-0.06 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_4">
+      <origin xyz="-0.06 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_5">
+      <origin xyz="-0.06 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_6">
+      <origin xyz="-0.06 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_7">
+      <origin xyz="-0.06 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_8">
+      <origin xyz="-0.06 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_9">
+      <origin xyz="-0.06 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_10">
+      <origin xyz="-0.06 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_11">
+      <origin xyz="-0.06 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_12">
+      <origin xyz="-0.06 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_13">
+      <origin xyz="-0.06 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_14">
+      <origin xyz="-0.06 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_0_15">
+      <origin xyz="-0.06 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_0">
+      <origin xyz="-0.052 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_1">
+      <origin xyz="-0.052 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_2">
+      <origin xyz="-0.052 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_3">
+      <origin xyz="-0.052 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_4">
+      <origin xyz="-0.052 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_5">
+      <origin xyz="-0.052 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_6">
+      <origin xyz="-0.052 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_7">
+      <origin xyz="-0.052 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_8">
+      <origin xyz="-0.052 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_9">
+      <origin xyz="-0.052 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_10">
+      <origin xyz="-0.052 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_11">
+      <origin xyz="-0.052 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_12">
+      <origin xyz="-0.052 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_13">
+      <origin xyz="-0.052 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_14">
+      <origin xyz="-0.052 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_1_15">
+      <origin xyz="-0.052 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_0">
+      <origin xyz="-0.044 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_1">
+      <origin xyz="-0.044 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_2">
+      <origin xyz="-0.044 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_3">
+      <origin xyz="-0.044 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_4">
+      <origin xyz="-0.044 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_5">
+      <origin xyz="-0.044 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_6">
+      <origin xyz="-0.044 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_7">
+      <origin xyz="-0.044 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_8">
+      <origin xyz="-0.044 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_9">
+      <origin xyz="-0.044 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_10">
+      <origin xyz="-0.044 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_11">
+      <origin xyz="-0.044 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_12">
+      <origin xyz="-0.044 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_13">
+      <origin xyz="-0.044 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_14">
+      <origin xyz="-0.044 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_2_15">
+      <origin xyz="-0.044 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_0">
+      <origin xyz="-0.036 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_1">
+      <origin xyz="-0.036 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_2">
+      <origin xyz="-0.036 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_3">
+      <origin xyz="-0.036 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_4">
+      <origin xyz="-0.036 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_5">
+      <origin xyz="-0.036 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_6">
+      <origin xyz="-0.036 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_7">
+      <origin xyz="-0.036 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_8">
+      <origin xyz="-0.036 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_9">
+      <origin xyz="-0.036 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_10">
+      <origin xyz="-0.036 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_11">
+      <origin xyz="-0.036 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_12">
+      <origin xyz="-0.036 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_13">
+      <origin xyz="-0.036 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_14">
+      <origin xyz="-0.036 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_3_15">
+      <origin xyz="-0.036 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_0">
+      <origin xyz="-0.028 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_1">
+      <origin xyz="-0.028 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_2">
+      <origin xyz="-0.028 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_3">
+      <origin xyz="-0.028 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_4">
+      <origin xyz="-0.028 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_5">
+      <origin xyz="-0.028 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_6">
+      <origin xyz="-0.028 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_7">
+      <origin xyz="-0.028 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_8">
+      <origin xyz="-0.028 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_9">
+      <origin xyz="-0.028 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_10">
+      <origin xyz="-0.028 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_11">
+      <origin xyz="-0.028 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_12">
+      <origin xyz="-0.028 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_13">
+      <origin xyz="-0.028 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_14">
+      <origin xyz="-0.028 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_4_15">
+      <origin xyz="-0.028 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_0">
+      <origin xyz="-0.02 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_1">
+      <origin xyz="-0.02 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_2">
+      <origin xyz="-0.02 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_3">
+      <origin xyz="-0.02 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_4">
+      <origin xyz="-0.02 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_11">
+      <origin xyz="-0.02 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_12">
+      <origin xyz="-0.02 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_13">
+      <origin xyz="-0.02 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_14">
+      <origin xyz="-0.02 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_5_15">
+      <origin xyz="-0.02 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_0">
+      <origin xyz="-0.012 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_1">
+      <origin xyz="-0.012 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_2">
+      <origin xyz="-0.012 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_3">
+      <origin xyz="-0.012 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_4">
+      <origin xyz="-0.012 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_11">
+      <origin xyz="-0.012 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_12">
+      <origin xyz="-0.012 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_13">
+      <origin xyz="-0.012 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_14">
+      <origin xyz="-0.012 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_6_15">
+      <origin xyz="-0.012 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_0">
+      <origin xyz="-0.004 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_1">
+      <origin xyz="-0.004 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_2">
+      <origin xyz="-0.004 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_3">
+      <origin xyz="-0.004 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_4">
+      <origin xyz="-0.004 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_11">
+      <origin xyz="-0.004 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_12">
+      <origin xyz="-0.004 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_13">
+      <origin xyz="-0.004 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_14">
+      <origin xyz="-0.004 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_7_15">
+      <origin xyz="-0.004 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_0">
+      <origin xyz="0.004 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_1">
+      <origin xyz="0.004 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_2">
+      <origin xyz="0.004 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_3">
+      <origin xyz="0.004 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_4">
+      <origin xyz="0.004 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_11">
+      <origin xyz="0.004 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_12">
+      <origin xyz="0.004 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_13">
+      <origin xyz="0.004 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_14">
+      <origin xyz="0.004 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_8_15">
+      <origin xyz="0.004 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_0">
+      <origin xyz="0.012 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_1">
+      <origin xyz="0.012 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_2">
+      <origin xyz="0.012 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_3">
+      <origin xyz="0.012 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_4">
+      <origin xyz="0.012 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_11">
+      <origin xyz="0.012 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_12">
+      <origin xyz="0.012 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_13">
+      <origin xyz="0.012 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_14">
+      <origin xyz="0.012 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_9_15">
+      <origin xyz="0.012 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_0">
+      <origin xyz="0.02 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_1">
+      <origin xyz="0.02 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_2">
+      <origin xyz="0.02 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_3">
+      <origin xyz="0.02 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_4">
+      <origin xyz="0.02 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_11">
+      <origin xyz="0.02 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_12">
+      <origin xyz="0.02 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_13">
+      <origin xyz="0.02 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_14">
+      <origin xyz="0.02 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_10_15">
+      <origin xyz="0.02 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_0">
+      <origin xyz="0.028 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_1">
+      <origin xyz="0.028 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_2">
+      <origin xyz="0.028 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_3">
+      <origin xyz="0.028 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_4">
+      <origin xyz="0.028 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_5">
+      <origin xyz="0.028 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_6">
+      <origin xyz="0.028 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_7">
+      <origin xyz="0.028 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_8">
+      <origin xyz="0.028 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_9">
+      <origin xyz="0.028 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_10">
+      <origin xyz="0.028 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_11">
+      <origin xyz="0.028 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_12">
+      <origin xyz="0.028 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_13">
+      <origin xyz="0.028 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_14">
+      <origin xyz="0.028 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_11_15">
+      <origin xyz="0.028 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_0">
+      <origin xyz="0.036 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_1">
+      <origin xyz="0.036 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_2">
+      <origin xyz="0.036 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_3">
+      <origin xyz="0.036 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_4">
+      <origin xyz="0.036 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_5">
+      <origin xyz="0.036 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_6">
+      <origin xyz="0.036 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_7">
+      <origin xyz="0.036 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_8">
+      <origin xyz="0.036 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_9">
+      <origin xyz="0.036 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_10">
+      <origin xyz="0.036 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_11">
+      <origin xyz="0.036 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_12">
+      <origin xyz="0.036 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_13">
+      <origin xyz="0.036 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_14">
+      <origin xyz="0.036 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_12_15">
+      <origin xyz="0.036 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_0">
+      <origin xyz="0.044 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_1">
+      <origin xyz="0.044 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_2">
+      <origin xyz="0.044 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_3">
+      <origin xyz="0.044 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_4">
+      <origin xyz="0.044 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_5">
+      <origin xyz="0.044 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_6">
+      <origin xyz="0.044 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_7">
+      <origin xyz="0.044 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_8">
+      <origin xyz="0.044 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_9">
+      <origin xyz="0.044 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_10">
+      <origin xyz="0.044 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_11">
+      <origin xyz="0.044 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_12">
+      <origin xyz="0.044 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_13">
+      <origin xyz="0.044 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_14">
+      <origin xyz="0.044 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_13_15">
+      <origin xyz="0.044 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_0">
+      <origin xyz="0.052 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_1">
+      <origin xyz="0.052 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_2">
+      <origin xyz="0.052 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_3">
+      <origin xyz="0.052 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_4">
+      <origin xyz="0.052 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_5">
+      <origin xyz="0.052 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_6">
+      <origin xyz="0.052 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_7">
+      <origin xyz="0.052 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_8">
+      <origin xyz="0.052 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_9">
+      <origin xyz="0.052 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_10">
+      <origin xyz="0.052 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_11">
+      <origin xyz="0.052 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_12">
+      <origin xyz="0.052 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_13">
+      <origin xyz="0.052 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_14">
+      <origin xyz="0.052 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_14_15">
+      <origin xyz="0.052 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_0">
+      <origin xyz="0.06 -0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_1">
+      <origin xyz="0.06 -0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_2">
+      <origin xyz="0.06 -0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_3">
+      <origin xyz="0.06 -0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_4">
+      <origin xyz="0.06 -0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_5">
+      <origin xyz="0.06 -0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_6">
+      <origin xyz="0.06 -0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_7">
+      <origin xyz="0.06 -0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_8">
+      <origin xyz="0.06 0.004 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_9">
+      <origin xyz="0.06 0.012 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_10">
+      <origin xyz="0.06 0.02 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_11">
+      <origin xyz="0.06 0.028 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_12">
+      <origin xyz="0.06 0.036 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_13">
+      <origin xyz="0.06 0.044 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_14">
+      <origin xyz="0.06 0.052 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="baseplate_stud_15_15">
+      <origin xyz="0.06 0.06 0.0041" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="base_green" />
+      </visual>
+    <visual name="root_plate">
+      <origin xyz="0 0 0.0048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.048 0.048 0.0032" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_0_0">
+      <origin xyz="-0.02 -0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_0_1">
+      <origin xyz="-0.02 -0.012 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_0_2">
+      <origin xyz="-0.02 -0.004 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_0_3">
+      <origin xyz="-0.02 0.004 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_0_4">
+      <origin xyz="-0.02 0.012 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_0_5">
+      <origin xyz="-0.02 0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_1_0">
+      <origin xyz="-0.012 -0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_1_5">
+      <origin xyz="-0.012 0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_2_0">
+      <origin xyz="-0.004 -0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_2_5">
+      <origin xyz="-0.004 0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_3_0">
+      <origin xyz="0.004 -0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_3_5">
+      <origin xyz="0.004 0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_4_0">
+      <origin xyz="0.012 -0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_4_5">
+      <origin xyz="0.012 0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_5_0">
+      <origin xyz="0.02 -0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_5_1">
+      <origin xyz="0.02 -0.012 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_5_2">
+      <origin xyz="0.02 -0.004 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_5_3">
+      <origin xyz="0.02 0.004 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_5_4">
+      <origin xyz="0.02 0.012 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="root_plate_stud_5_5">
+      <origin xyz="0.02 0.02 0.0073" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_0">
+      <origin xyz="0 0 0.0112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="lower_trunk_1">
+      <origin xyz="0 0 0.0208" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_2">
+      <origin xyz="0 0 0.0304" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_3">
+      <origin xyz="0 0 0.04" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="lower_trunk_4">
+      <origin xyz="0 0 0.0496" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5">
+      <origin xyz="0 0 0.0592" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_0_0">
+      <origin xyz="-0.012 -0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_0_1">
+      <origin xyz="-0.012 -0.004 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_0_2">
+      <origin xyz="-0.012 0.004 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_0_3">
+      <origin xyz="-0.012 0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_1_0">
+      <origin xyz="-0.004 -0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_1_3">
+      <origin xyz="-0.004 0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_2_0">
+      <origin xyz="0.004 -0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_2_3">
+      <origin xyz="0.004 0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_3_0">
+      <origin xyz="0.012 -0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_3_1">
+      <origin xyz="0.012 -0.004 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_3_2">
+      <origin xyz="0.012 0.004 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="lower_trunk_5_stud_3_3">
+      <origin xyz="0.012 0.012 0.0649" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_0">
+      <origin xyz="0 0 0.0688" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_1">
+      <origin xyz="0 0 0.0784" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_2">
+      <origin xyz="0 0 0.088" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="upper_trunk_3">
+      <origin xyz="0 0 0.0976" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_4">
+      <origin xyz="0 0 0.1072" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_round_brick">
+      <origin xyz="0 0 0.1168" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_6">
+      <origin xyz="0 0 0.1264" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_7">
+      <origin xyz="0 0 0.136" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="upper_trunk_8">
+      <origin xyz="0 0 0.1456" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_9">
+      <origin xyz="0 0 0.1552" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_10">
+      <origin xyz="0 0 0.1648" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_11">
+      <origin xyz="0 0 0.1744" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="upper_trunk_12">
+      <origin xyz="0 0 0.184" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="upper_trunk_13">
+      <origin xyz="0 0 0.1936" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="branch_mount_0">
+      <origin xyz="0.012 0 0.132" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="branch_mount_1">
+      <origin xyz="-0.012 1.46958e-18 0.1512" rpy="0 0 3.14159" />
+      <geometry>
+        <box size="0.008 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="branch_mount_2">
+      <origin xyz="7.34788e-19 0.012 0.1704" rpy="0 0 1.5708" />
+      <geometry>
+        <box size="0.008 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="branch_mount_3">
+      <origin xyz="7.34788e-19 -0.012 0.1848" rpy="0 0 -1.5708" />
+      <geometry>
+        <box size="0.008 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="crown_plate">
+      <origin xyz="0 0 0.2" rpy="0 0 0" />
+      <geometry>
+        <box size="0.08 0.08 0.0032" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_0_0">
+      <origin xyz="-0.036 -0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_0_1">
+      <origin xyz="-0.036 -0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_0_2">
+      <origin xyz="-0.036 -0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_0_7">
+      <origin xyz="-0.036 0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_0_8">
+      <origin xyz="-0.036 0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_0_9">
+      <origin xyz="-0.036 0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_1_0">
+      <origin xyz="-0.028 -0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_1_1">
+      <origin xyz="-0.028 -0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_1_2">
+      <origin xyz="-0.028 -0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_1_7">
+      <origin xyz="-0.028 0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_1_8">
+      <origin xyz="-0.028 0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_1_9">
+      <origin xyz="-0.028 0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_2_0">
+      <origin xyz="-0.02 -0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_2_1">
+      <origin xyz="-0.02 -0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_2_2">
+      <origin xyz="-0.02 -0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_2_7">
+      <origin xyz="-0.02 0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_2_8">
+      <origin xyz="-0.02 0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_2_9">
+      <origin xyz="-0.02 0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_7_0">
+      <origin xyz="0.02 -0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_7_1">
+      <origin xyz="0.02 -0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_7_2">
+      <origin xyz="0.02 -0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_7_7">
+      <origin xyz="0.02 0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_7_8">
+      <origin xyz="0.02 0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_7_9">
+      <origin xyz="0.02 0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_8_0">
+      <origin xyz="0.028 -0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_8_1">
+      <origin xyz="0.028 -0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_8_2">
+      <origin xyz="0.028 -0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_8_7">
+      <origin xyz="0.028 0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_8_8">
+      <origin xyz="0.028 0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_8_9">
+      <origin xyz="0.028 0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_9_0">
+      <origin xyz="0.036 -0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_9_1">
+      <origin xyz="0.036 -0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_9_2">
+      <origin xyz="0.036 -0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_9_7">
+      <origin xyz="0.036 0.02 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_9_8">
+      <origin xyz="0.036 0.028 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_plate_stud_9_9">
+      <origin xyz="0.036 0.036 0.2025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_center">
+      <origin xyz="0 0 0.2064" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_0_0">
+      <origin xyz="-0.012 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_0_1">
+      <origin xyz="-0.012 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_0_2">
+      <origin xyz="-0.012 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_0_3">
+      <origin xyz="-0.012 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_1_0">
+      <origin xyz="-0.004 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_1_1">
+      <origin xyz="-0.004 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_1_2">
+      <origin xyz="-0.004 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_1_3">
+      <origin xyz="-0.004 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_2_0">
+      <origin xyz="0.004 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_2_1">
+      <origin xyz="0.004 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_2_2">
+      <origin xyz="0.004 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_2_3">
+      <origin xyz="0.004 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_3_0">
+      <origin xyz="0.012 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_3_1">
+      <origin xyz="0.012 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_3_2">
+      <origin xyz="0.012 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_center_stud_3_3">
+      <origin xyz="0.012 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_east">
+      <origin xyz="0.028 0 0.2064" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.032 0.0096" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_0_0">
+      <origin xyz="0.02 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_0_1">
+      <origin xyz="0.02 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_0_2">
+      <origin xyz="0.02 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_0_3">
+      <origin xyz="0.02 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_1_0">
+      <origin xyz="0.028 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_1_1">
+      <origin xyz="0.028 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_1_2">
+      <origin xyz="0.028 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_1_3">
+      <origin xyz="0.028 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_2_0">
+      <origin xyz="0.036 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_2_1">
+      <origin xyz="0.036 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_2_2">
+      <origin xyz="0.036 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_east_stud_2_3">
+      <origin xyz="0.036 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_west">
+      <origin xyz="-0.028 0 0.2064" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.032 0.0096" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_0_0">
+      <origin xyz="-0.036 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_0_1">
+      <origin xyz="-0.036 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_0_2">
+      <origin xyz="-0.036 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_0_3">
+      <origin xyz="-0.036 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_1_0">
+      <origin xyz="-0.028 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_1_1">
+      <origin xyz="-0.028 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_1_2">
+      <origin xyz="-0.028 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_1_3">
+      <origin xyz="-0.028 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_2_0">
+      <origin xyz="-0.02 -0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_2_1">
+      <origin xyz="-0.02 -0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_2_2">
+      <origin xyz="-0.02 0.004 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_west_stud_2_3">
+      <origin xyz="-0.02 0.012 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="crown_north">
+      <origin xyz="0 0.028 0.2064" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.024 0.0096" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_0_0">
+      <origin xyz="-0.012 0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_0_1">
+      <origin xyz="-0.012 0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_0_2">
+      <origin xyz="-0.012 0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_1_0">
+      <origin xyz="-0.004 0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_1_1">
+      <origin xyz="-0.004 0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_1_2">
+      <origin xyz="-0.004 0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_2_0">
+      <origin xyz="0.004 0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_2_1">
+      <origin xyz="0.004 0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_2_2">
+      <origin xyz="0.004 0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_3_0">
+      <origin xyz="0.012 0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_3_1">
+      <origin xyz="0.012 0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_north_stud_3_2">
+      <origin xyz="0.012 0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="crown_south">
+      <origin xyz="0 -0.028 0.2064" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.024 0.0096" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_0_0">
+      <origin xyz="-0.012 -0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_0_1">
+      <origin xyz="-0.012 -0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_0_2">
+      <origin xyz="-0.012 -0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_1_0">
+      <origin xyz="-0.004 -0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_1_1">
+      <origin xyz="-0.004 -0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_1_2">
+      <origin xyz="-0.004 -0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_2_0">
+      <origin xyz="0.004 -0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_2_1">
+      <origin xyz="0.004 -0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_2_2">
+      <origin xyz="0.004 -0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_3_0">
+      <origin xyz="0.012 -0.036 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_3_1">
+      <origin xyz="0.012 -0.028 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="crown_south_stud_3_2">
+      <origin xyz="0.012 -0.02 0.2121" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    </link>
+  <link name="branch_0">
+    <visual name="hinge_round">
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.016" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_inner">
+      <origin xyz="0.024 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_outer">
+      <origin xyz="0.056 0 0.0048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="limb_slope">
+      <origin xyz="0.072 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/lego_branch_slope.obj" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="leaf_plate">
+      <origin xyz="0.064 0 0.0112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.048 0.0032" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner">
+      <origin xyz="0.048 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_0">
+      <origin xyz="0.036 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_1">
+      <origin xyz="0.036 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_2">
+      <origin xyz="0.036 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_3">
+      <origin xyz="0.036 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_0">
+      <origin xyz="0.044 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_1">
+      <origin xyz="0.044 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_2">
+      <origin xyz="0.044 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_3">
+      <origin xyz="0.044 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_0">
+      <origin xyz="0.052 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_1">
+      <origin xyz="0.052 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_2">
+      <origin xyz="0.052 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_3">
+      <origin xyz="0.052 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_0">
+      <origin xyz="0.06 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_1">
+      <origin xyz="0.06 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_2">
+      <origin xyz="0.06 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_3">
+      <origin xyz="0.06 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer">
+      <origin xyz="0.08 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_0">
+      <origin xyz="0.068 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_1">
+      <origin xyz="0.068 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_2">
+      <origin xyz="0.068 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_3">
+      <origin xyz="0.068 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_0">
+      <origin xyz="0.076 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_1">
+      <origin xyz="0.076 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_2">
+      <origin xyz="0.076 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_3">
+      <origin xyz="0.076 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_0">
+      <origin xyz="0.084 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_1">
+      <origin xyz="0.084 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_2">
+      <origin xyz="0.084 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_3">
+      <origin xyz="0.084 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_0">
+      <origin xyz="0.092 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_1">
+      <origin xyz="0.092 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_2">
+      <origin xyz="0.092 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_3">
+      <origin xyz="0.092 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_0">
+      <origin xyz="0.036 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_1">
+      <origin xyz="0.036 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_0">
+      <origin xyz="0.044 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_1">
+      <origin xyz="0.044 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_0">
+      <origin xyz="0.052 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_1">
+      <origin xyz="0.052 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_0">
+      <origin xyz="0.06 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_1">
+      <origin xyz="0.06 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_0">
+      <origin xyz="0.068 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_1">
+      <origin xyz="0.068 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_0">
+      <origin xyz="0.076 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_1">
+      <origin xyz="0.076 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_0">
+      <origin xyz="0.084 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_1">
+      <origin xyz="0.084 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_0">
+      <origin xyz="0.092 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_1">
+      <origin xyz="0.092 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    </link>
+  <link name="branch_1">
+    <visual name="hinge_round">
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.016" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_inner">
+      <origin xyz="0.024 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_outer">
+      <origin xyz="0.056 0 0.0048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="limb_slope">
+      <origin xyz="0.072 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/lego_branch_slope.obj" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="leaf_plate">
+      <origin xyz="0.064 0 0.0112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.048 0.0032" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner">
+      <origin xyz="0.048 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_0">
+      <origin xyz="0.036 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_1">
+      <origin xyz="0.036 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_2">
+      <origin xyz="0.036 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_3">
+      <origin xyz="0.036 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_0">
+      <origin xyz="0.044 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_1">
+      <origin xyz="0.044 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_2">
+      <origin xyz="0.044 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_3">
+      <origin xyz="0.044 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_0">
+      <origin xyz="0.052 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_1">
+      <origin xyz="0.052 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_2">
+      <origin xyz="0.052 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_3">
+      <origin xyz="0.052 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_0">
+      <origin xyz="0.06 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_1">
+      <origin xyz="0.06 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_2">
+      <origin xyz="0.06 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_3">
+      <origin xyz="0.06 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_outer">
+      <origin xyz="0.08 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_0">
+      <origin xyz="0.068 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_1">
+      <origin xyz="0.068 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_2">
+      <origin xyz="0.068 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_3">
+      <origin xyz="0.068 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_0">
+      <origin xyz="0.076 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_1">
+      <origin xyz="0.076 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_2">
+      <origin xyz="0.076 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_3">
+      <origin xyz="0.076 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_0">
+      <origin xyz="0.084 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_1">
+      <origin xyz="0.084 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_2">
+      <origin xyz="0.084 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_3">
+      <origin xyz="0.084 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_0">
+      <origin xyz="0.092 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_1">
+      <origin xyz="0.092 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_2">
+      <origin xyz="0.092 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_3">
+      <origin xyz="0.092 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_0">
+      <origin xyz="0.036 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_1">
+      <origin xyz="0.036 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_0">
+      <origin xyz="0.044 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_1">
+      <origin xyz="0.044 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_0">
+      <origin xyz="0.052 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_1">
+      <origin xyz="0.052 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_0">
+      <origin xyz="0.06 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_1">
+      <origin xyz="0.06 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_0">
+      <origin xyz="0.068 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_1">
+      <origin xyz="0.068 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_0">
+      <origin xyz="0.076 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_1">
+      <origin xyz="0.076 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_0">
+      <origin xyz="0.084 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_1">
+      <origin xyz="0.084 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_0">
+      <origin xyz="0.092 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_1">
+      <origin xyz="0.092 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    </link>
+  <link name="branch_2">
+    <visual name="hinge_round">
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.016" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_inner">
+      <origin xyz="0.024 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_outer">
+      <origin xyz="0.056 0 0.0048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="limb_slope">
+      <origin xyz="0.072 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/lego_branch_slope.obj" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="leaf_plate">
+      <origin xyz="0.064 0 0.0112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.048 0.0032" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner">
+      <origin xyz="0.048 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_0">
+      <origin xyz="0.036 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_1">
+      <origin xyz="0.036 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_2">
+      <origin xyz="0.036 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_3">
+      <origin xyz="0.036 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_0">
+      <origin xyz="0.044 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_1">
+      <origin xyz="0.044 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_2">
+      <origin xyz="0.044 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_3">
+      <origin xyz="0.044 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_0">
+      <origin xyz="0.052 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_1">
+      <origin xyz="0.052 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_2">
+      <origin xyz="0.052 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_3">
+      <origin xyz="0.052 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_0">
+      <origin xyz="0.06 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_1">
+      <origin xyz="0.06 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_2">
+      <origin xyz="0.06 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_3">
+      <origin xyz="0.06 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer">
+      <origin xyz="0.08 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_0">
+      <origin xyz="0.068 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_1">
+      <origin xyz="0.068 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_2">
+      <origin xyz="0.068 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_3">
+      <origin xyz="0.068 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_0">
+      <origin xyz="0.076 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_1">
+      <origin xyz="0.076 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_2">
+      <origin xyz="0.076 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_3">
+      <origin xyz="0.076 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_0">
+      <origin xyz="0.084 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_1">
+      <origin xyz="0.084 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_2">
+      <origin xyz="0.084 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_3">
+      <origin xyz="0.084 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_0">
+      <origin xyz="0.092 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_1">
+      <origin xyz="0.092 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_2">
+      <origin xyz="0.092 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_3">
+      <origin xyz="0.092 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="yellow_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_0">
+      <origin xyz="0.036 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_1">
+      <origin xyz="0.036 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_0">
+      <origin xyz="0.044 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_1">
+      <origin xyz="0.044 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_0">
+      <origin xyz="0.052 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_1">
+      <origin xyz="0.052 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_0">
+      <origin xyz="0.06 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_1">
+      <origin xyz="0.06 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_0">
+      <origin xyz="0.068 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_1">
+      <origin xyz="0.068 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_0">
+      <origin xyz="0.076 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_1">
+      <origin xyz="0.076 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_0">
+      <origin xyz="0.084 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_1">
+      <origin xyz="0.084 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_0">
+      <origin xyz="0.092 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_1">
+      <origin xyz="0.092 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    </link>
+  <link name="branch_3">
+    <visual name="hinge_round">
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.008" length="0.016" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_inner">
+      <origin xyz="0.024 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="limb_outer">
+      <origin xyz="0.056 0 0.0048" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.016 0.0096" />
+        </geometry>
+      <material name="dark_brown" />
+      </visual>
+    <visual name="limb_slope">
+      <origin xyz="0.072 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="assets/meshes/lego_branch_slope.obj" />
+        </geometry>
+      <material name="reddish_brown" />
+      </visual>
+    <visual name="leaf_plate">
+      <origin xyz="0.064 0 0.0112" rpy="0 0 0" />
+      <geometry>
+        <box size="0.064 0.048 0.0032" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_inner">
+      <origin xyz="0.048 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_0">
+      <origin xyz="0.036 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_1">
+      <origin xyz="0.036 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_2">
+      <origin xyz="0.036 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_0_3">
+      <origin xyz="0.036 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_0">
+      <origin xyz="0.044 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_1">
+      <origin xyz="0.044 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_2">
+      <origin xyz="0.044 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_1_3">
+      <origin xyz="0.044 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_0">
+      <origin xyz="0.052 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_1">
+      <origin xyz="0.052 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_2">
+      <origin xyz="0.052 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_2_3">
+      <origin xyz="0.052 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_0">
+      <origin xyz="0.06 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_1">
+      <origin xyz="0.06 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_2">
+      <origin xyz="0.06 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_inner_stud_3_3">
+      <origin xyz="0.06 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="dark_green" />
+      </visual>
+    <visual name="leaf_brick_outer">
+      <origin xyz="0.08 0 0.0176" rpy="0 0 0" />
+      <geometry>
+        <box size="0.032 0.032 0.0096" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_0">
+      <origin xyz="0.068 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_1">
+      <origin xyz="0.068 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_2">
+      <origin xyz="0.068 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_0_3">
+      <origin xyz="0.068 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_0">
+      <origin xyz="0.076 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_1">
+      <origin xyz="0.076 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_2">
+      <origin xyz="0.076 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_1_3">
+      <origin xyz="0.076 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_0">
+      <origin xyz="0.084 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_1">
+      <origin xyz="0.084 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_2">
+      <origin xyz="0.084 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_2_3">
+      <origin xyz="0.084 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_0">
+      <origin xyz="0.092 -0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_1">
+      <origin xyz="0.092 -0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_2">
+      <origin xyz="0.092 0.004 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_brick_outer_stud_3_3">
+      <origin xyz="0.092 0.012 0.0233" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_0">
+      <origin xyz="0.036 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_0_1">
+      <origin xyz="0.036 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_0">
+      <origin xyz="0.044 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_1_1">
+      <origin xyz="0.044 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_0">
+      <origin xyz="0.052 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_2_1">
+      <origin xyz="0.052 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_0">
+      <origin xyz="0.06 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_3_1">
+      <origin xyz="0.06 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_0">
+      <origin xyz="0.068 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_4_1">
+      <origin xyz="0.068 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_0">
+      <origin xyz="0.076 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_5_1">
+      <origin xyz="0.076 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_0">
+      <origin xyz="0.084 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_6_1">
+      <origin xyz="0.084 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_0">
+      <origin xyz="0.092 -0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    <visual name="leaf_plate_stud_7_1">
+      <origin xyz="0.092 0.02 0.0137" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0024" length="0.0018" />
+        </geometry>
+      <material name="bright_green" />
+      </visual>
+    </link>
+  <joint name="trunk_to_branch_0" type="revolute">
+    <origin xyz="0.024 0 0.132" rpy="0 0 0" />
+    <parent link="trunk" />
+    <child link="branch_0" />
+    <axis xyz="0 -1 0" />
+    <limit effort="2" velocity="1.4" lower="-0.2" upper="0.2" />
+    <dynamics damping="0.08" friction="0.03" />
+    </joint>
+  <joint name="trunk_to_branch_1" type="revolute">
+    <origin xyz="-0.024 2.93915e-18 0.1512" rpy="0 0 3.14159" />
+    <parent link="trunk" />
+    <child link="branch_1" />
+    <axis xyz="0 -1 0" />
+    <limit effort="2" velocity="1.4" lower="-0.2" upper="0.2" />
+    <dynamics damping="0.08" friction="0.03" />
+    </joint>
+  <joint name="trunk_to_branch_2" type="revolute">
+    <origin xyz="1.46958e-18 0.024 0.1704" rpy="0 0 1.5708" />
+    <parent link="trunk" />
+    <child link="branch_2" />
+    <axis xyz="0 -1 0" />
+    <limit effort="2" velocity="1.4" lower="-0.2" upper="0.2" />
+    <dynamics damping="0.08" friction="0.03" />
+    </joint>
+  <joint name="trunk_to_branch_3" type="revolute">
+    <origin xyz="1.46958e-18 -0.024 0.1848" rpy="0 0 -1.5708" />
+    <parent link="trunk" />
+    <child link="branch_3" />
+    <axis xyz="0 -1 0" />
+    <limit effort="2" velocity="1.4" lower="-0.2" upper="0.2" />
+    <dynamics damping="0.08" friction="0.03" />
+    </joint>
+  </robot>
