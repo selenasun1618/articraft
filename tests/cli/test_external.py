@@ -95,12 +95,12 @@ def test_external_categories_lists_local_categories(tmp_path: Path, capsys) -> N
     assert capsys.readouterr().out.strip() == "desk_lamp"
 
 
-def test_external_docs_reference_current_commands() -> None:
+def test_authoring_docs_point_to_internal_lego_workflow() -> None:
     root = Path(__file__).resolve().parents[2]
 
     external_docs = (root / "EXTERNAL_AGENT_DATA.md").read_text(encoding="utf-8")
 
-    assert "articraft external init" in external_docs
-    assert "articraft compile <record_id>" in external_docs
-    assert "articraft external finalize" in external_docs
-    assert "articraft external check" not in external_docs
+    assert "articraft generate" in external_docs
+    assert "articraft rerun" in external_docs
+    assert "Brick Owl stock verification" in external_docs
+    assert "articraft external" not in external_docs
