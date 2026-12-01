@@ -1,7 +1,7 @@
 [project]
 name = "articraft"
 version = "0.1.0"
-description = "Local-first agentic articulated object generation and viewing."
+description = "Local-first LEGO assembly generation, viewing, and live stock verification."
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
 license = { file = "LICENSE" }

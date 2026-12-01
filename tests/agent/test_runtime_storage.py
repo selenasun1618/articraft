@@ -561,7 +561,9 @@ def test_successful_run_copies_only_referenced_mesh_assets(
 def test_library_run_and_rerun_preserve_category_metadata(
     fake_agent: None,
     tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
 ) -> None:
+    monkeypatch.setenv("ARTICRAFT_CODEX_MODEL", "gpt-6.2-sol")
     repo_root = tmp_path
     exit_code = asyncio.run(
         runner.run_from_input(
@@ -629,6 +631,7 @@ def test_library_run_and_rerun_preserve_category_metadata(
     assert len(run_dirs) == 2
     latest_run_metadata = json.loads((run_dirs[-1] / "run.json").read_text(encoding="utf-8"))
     assert latest_run_metadata["status"] == "success"
+    assert latest_run_metadata["provider"] == "codex-cli"
     assert latest_run_metadata["run_mode"] == "library_single"
     assert not (run_dirs[-1] / "staging" / record_dir.name).exists()
 

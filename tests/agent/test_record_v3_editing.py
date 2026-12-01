@@ -33,6 +33,7 @@ class SeedInspectingAgent(FakeAgent):
 def fake_agent(monkeypatch: pytest.MonkeyPatch) -> None:
     SeedInspectingAgent.seed_snapshots = []
     monkeypatch.setattr(runner, "ArticraftAgent", SeedInspectingAgent)
+    monkeypatch.setenv("ARTICRAFT_CODEX_MODEL", "gpt-6.2-sol")
 
 
 def _record_ids(repo_root: Path) -> list[str]:
@@ -202,6 +203,7 @@ def test_internal_edit_of_external_parent_uses_designer_system_prompt(
 
     assert outcome.exit_code == 1
     assert captured["system_prompt_path"] == DESIGNER_PROMPT_NAME
+    assert captured["provider"] == "codex-cli"
 
 
 def test_history_api_and_revision_file_routes_traverse_lineage(
