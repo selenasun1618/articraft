@@ -90,23 +90,8 @@ class ViewerFileResolver:
         elif requested_path.parts in {
             ("lego", name) for name in ("render.png", "bom.json", "stock.json")
         }:
-            record = self.repo.read_json(self.repo.layout.record_metadata_path(record_id))
-            if not isinstance(record, dict):
-                raise HTTPException(status_code=404, detail=f"Record not found: {record_id}")
-            root = self.repo.layout.record_revision_dir(
-                record_id, active_revision_id(self.repo, record_id, record=record)
-            ).resolve()
+            _, root, _ = self._resolve_record_lego_artifacts(record_id)
             target = (root / requested_path).resolve()
-            bom = self.repo.read_json(root / "lego" / "bom.json")
-            model_path = root / "model.py"
-            if (
-                not isinstance(bom, dict)
-                or not model_path.is_file()
-                or (sha256_file(model_path) != bom.get("source_sha256"))
-            ):
-                raise HTTPException(
-                    status_code=404, detail="LEGO audit is unavailable for this revision"
-                )
         elif requested_path.parts in {
             ("prompt.txt",),
             ("model.py",),
@@ -144,6 +129,34 @@ class ViewerFileResolver:
             raise HTTPException(status_code=404, detail=f"File not found: {file_path}")
 
         return root, target
+
+    def _resolve_record_lego_artifacts(self, record_id: str) -> tuple[str, Path, dict[str, Any]]:
+        record = self.repo.read_json(self.repo.layout.record_metadata_path(record_id))
+        if not isinstance(record, dict):
+            raise HTTPException(status_code=404, detail=f"Record not found: {record_id}")
+        revision_id = active_revision_id(self.repo, record_id, record=record)
+        root = self.repo.layout.record_revision_dir(record_id, revision_id).resolve()
+        model_path = (root / "model.py").resolve()
+        bom_path = (root / "lego" / "bom.json").resolve()
+        self._ensure_within_root(model_path, root)
+        self._ensure_within_root(bom_path, root)
+        bom = self.repo.read_json(bom_path)
+        if (
+            not isinstance(bom, dict)
+            or not model_path.is_file()
+            or sha256_file(model_path) != bom.get("source_sha256")
+        ):
+            raise HTTPException(
+                status_code=404, detail="LEGO audit is unavailable for this revision"
+            )
+        return revision_id, root, bom
+
+    def read_record_lego_audit(self, record_id: str) -> tuple[str, dict[str, Any], Any]:
+        self._validate_record_id(record_id)
+        revision_id, root, bom = self._resolve_record_lego_artifacts(record_id)
+        stock_path = (root / "lego" / "stock.json").resolve()
+        self._ensure_within_root(stock_path, root)
+        return revision_id, bom, self.repo.read_json(stock_path)
 
     async def resolve_record_target_with_materialization(
         self, record_id: str, file_path: str

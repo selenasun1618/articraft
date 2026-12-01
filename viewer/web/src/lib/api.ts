@@ -28,6 +28,15 @@ export interface RecordTextFileResult {
   preview_byte_limit: number | null;
 }
 
+export interface RecordBrickOwlWishlist {
+  revision_id: string;
+  fingerprint: string;
+  pieces: number;
+  stock_verified: boolean;
+  items: { boid: string; qty: string }[];
+  unavailable_reason: string | null;
+}
+
 export class HttpError extends Error {
   readonly status: number;
 
@@ -82,6 +91,16 @@ export async function fetchRecordSummary(recordId: string): Promise<RecordSummar
 
 export async function fetchRecordHistory(recordId: string): Promise<RecordHistory> {
   return fetchJson<RecordHistory>(`/api/records/${encodeURIComponent(recordId)}/history`);
+}
+
+export function fetchRecordBrickOwlWishlist(
+  recordId: string,
+  signal?: AbortSignal,
+): Promise<RecordBrickOwlWishlist> {
+  return fetchJson<RecordBrickOwlWishlist>(
+    `/api/records/${encodeURIComponent(recordId)}/lego/brick-owl`,
+    { cache: "no-store", signal },
+  );
 }
 
 type BrowseParams = {

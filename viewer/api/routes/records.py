@@ -2,9 +2,10 @@ from __future__ import annotations
 
 import asyncio
 
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, HTTPException, Query, Response
 
 from storage.identifiers import validate_record_id
+from viewer.api.brick_owl import build_brick_owl_wishlist
 from viewer.api.dependencies import FileResolverDep, ViewerStoreDep
 from viewer.api.file_manager import open_in_file_manager
 from viewer.api.schemas import (
@@ -12,6 +13,7 @@ from viewer.api.schemas import (
     DeleteStagingResponse,
     OpenRecordFolderResponse,
     OpenStagingFolderResponse,
+    RecordBrickOwlResponse,
     RecordBrowseIdsResponse,
     RecordBrowseResponse,
     RecordHistoryResponse,
@@ -47,6 +49,21 @@ async def record_history(record_id: str, store: ViewerStoreDep) -> RecordHistory
     if history is None:
         raise HTTPException(status_code=404, detail=f"Record not found: {record_id}")
     return history
+
+
+@router.get("/api/records/{record_id}/lego/brick-owl", response_model=RecordBrickOwlResponse)
+def record_brick_owl_wishlist(
+    record_id: str, resolver: FileResolverDep, response: Response
+) -> RecordBrickOwlResponse:
+    try:
+        revision_id, bom, stock = resolver.read_record_lego_audit(record_id)
+        result = build_brick_owl_wishlist(revision_id, bom, stock)
+    except ValueError as exc:
+        raise HTTPException(
+            status_code=422, detail="The LEGO audit is invalid for this revision"
+        ) from exc
+    response.headers["Cache-Control"] = "no-store"
+    return result
 
 
 @router.get("/api/records/browse", response_model=RecordBrowseResponse)

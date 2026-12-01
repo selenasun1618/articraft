@@ -1,17 +1,21 @@
 import { useEffect, useState, type JSX } from "react";
+import { useQuery } from "@tanstack/react-query";
 
 import { useViewer, useViewerDispatch } from "@/lib/viewer-context";
 import {
+  fetchRecordBrickOwlWishlist,
   fetchRecordFile,
   fetchRecordHistory,
   fetchRecordTraceFile,
   fetchStagingFile,
   fetchStagingTraceFile,
+  type RecordBrickOwlWishlist,
 } from "@/lib/api";
 import type { RecordHistory, RecordHistoryRevision, RecordSummary } from "@/lib/types";
 import { findStagingEntryInBootstrap } from "@/lib/record-summary";
 import { TracePanel } from "@/components/inspector/TracePanel";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Skeleton } from "@/components/ui/skeleton";
 
@@ -36,6 +40,95 @@ function SectionLabel({ children }: { children: React.ReactNode }): JSX.Element 
       <span className="text-[10px] font-medium uppercase tracking-[0.05em] text-[var(--text-tertiary)]">{children}</span>
       <div className="h-px flex-1 bg-[var(--border-subtle)]" />
     </div>
+  );
+}
+
+function submitBrickOwlWishlist(target: Document, items: RecordBrickOwlWishlist["items"]): void {
+  const form = target.createElement("form");
+  form.method = "post";
+  form.action = "https://www.brickowl.com/addtowishlist";
+
+  const data = target.createElement("input");
+  data.type = "hidden";
+  data.name = "data";
+  data.value = JSON.stringify({ items });
+  form.append(data);
+  target.body.append(form);
+  form.submit();
+  form.remove();
+}
+
+function LegoAssemblySection({ record }: { record: RecordSummary }): JSX.Element | null {
+  const recordId = record.record_id;
+  const { data: wishlist } = useQuery({
+    queryKey: ["brick-owl-wishlist", recordId, record.active_revision_id, record.updated_at],
+    queryFn: ({ signal }) => fetchRecordBrickOwlWishlist(recordId, signal),
+    retry: false,
+  });
+  const [opening, setOpening] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  if (!wishlist || (record.active_revision_id && wishlist.revision_id !== record.active_revision_id)) {
+    return null;
+  }
+
+  async function openBrickOwl(current: RecordBrickOwlWishlist): Promise<void> {
+    const tab = window.open("about:blank", "_blank");
+    if (tab) {
+      tab.opener = null;
+      tab.document.title = "Opening Brick Owl";
+      tab.document.body.textContent = "Checking the Articraft parts list…";
+    }
+
+    setOpening(true);
+    setError(null);
+    try {
+      const latest = await fetchRecordBrickOwlWishlist(recordId);
+      if (latest.revision_id !== current.revision_id || latest.fingerprint !== current.fingerprint) {
+        throw new Error("The LEGO assembly changed. Refresh the viewer and try again.");
+      }
+      if (latest.unavailable_reason) throw new Error(latest.unavailable_reason);
+      if (!tab?.closed) submitBrickOwlWishlist(tab?.document ?? document, latest.items);
+    } catch (cause) {
+      tab?.close();
+      setError(cause instanceof Error ? cause.message : "Unable to open Brick Owl.");
+    } finally {
+      setOpening(false);
+    }
+  }
+
+  const unavailable = wishlist.unavailable_reason;
+  return (
+    <section>
+      <SectionLabel>LEGO assembly</SectionLabel>
+      <div className="flex flex-wrap items-center gap-2">
+        <Badge variant={wishlist.stock_verified ? "success" : "secondary"}>
+          {wishlist.stock_verified ? "U.S. stock verified" : "Stock unverified"}
+        </Badge>
+        <span className="text-[11px] text-[var(--text-secondary)]">
+          {wishlist.pieces} {wishlist.pieces === 1 ? "piece" : "pieces"}
+        </span>
+      </div>
+      <div className="mt-2 flex flex-wrap items-center gap-3 text-[11px]">
+        {([ ["render.png", "Render"], ["bom.json", "Parts list"], ["stock.json", "Stock report"] ] as const)
+          .map(([filename, label]) => (
+            <a
+              key={filename}
+              href={`/api/records/${encodeURIComponent(recordId)}/files/lego/${filename}`}
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-2"
+            >
+              {label}
+            </a>
+          ))}
+        <Button size="sm" variant="outline" disabled={opening || !!unavailable} onClick={() => void openBrickOwl(wishlist)}>
+          {opening ? "Opening Brick Owl…" : "Buy on Brick Owl"}
+        </Button>
+      </div>
+      {unavailable ? <p className="mt-2 text-[11px] text-[var(--text-secondary)]">{unavailable}</p> : null}
+      {error ? <p role="alert" className="mt-2 text-[11px] text-[var(--text-secondary)]">{error}</p> : null}
+    </section>
   );
 }
 
@@ -183,7 +276,6 @@ function HistoryPanel({
 export function MetadataPanel(): JSX.Element {
   const { bootstrap, selectedRecordId, selectedRecordSummary, selection } = useViewer();
   const [compileReport, setCompileReport] = useState<Record<string, unknown> | null>(null);
-  const [stockAudit, setStockAudit] = useState<{ recordId: string; passed: boolean } | null>(null);
   const [cost, setCost] = useState<Record<string, unknown> | null>(null);
   const [traceText, setTraceText] = useState<string | null>(null);
   const [history, setHistory] = useState<RecordHistory | null>(null);
@@ -276,16 +368,6 @@ export function MetadataPanel(): JSX.Element {
           })
           .catch(() => {
             if (!cancelled) setCompileReport(null);
-          }),
-      );
-      promises.push(
-        fetchRecordFile(selectedRecordId, "lego/stock.json")
-          .then((text) => {
-            const audit = JSON.parse(text) as { passed?: unknown };
-            if (!cancelled) setStockAudit({ recordId: selectedRecordId, passed: audit.passed === true });
-          })
-          .catch(() => {
-            if (!cancelled) setStockAudit(null);
           }),
       );
     } else {
@@ -504,28 +586,7 @@ export function MetadataPanel(): JSX.Element {
           ) : null}
         </section>
 
-        {stockAudit?.recordId === record.record_id && (
-          <section>
-            <SectionLabel>LEGO assembly</SectionLabel>
-            <Badge variant={stockAudit.passed ? "success" : "secondary"}>
-              {stockAudit.passed ? "U.S. stock verified" : "Stock unverified"}
-            </Badge>
-            <div className="mt-2 flex flex-wrap gap-3 text-[11px]">
-              {([ ["render.png", "Render"], ["bom.json", "Parts list"], ["stock.json", "Stock report"] ] as const)
-                .map(([filename, label]) => (
-                  <a
-                    key={filename}
-                    href={`/api/records/${encodeURIComponent(record.record_id)}/files/lego/${filename}`}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="underline underline-offset-2"
-                  >
-                    {label}
-                  </a>
-                ))}
-            </div>
-          </section>
-        )}
+        <LegoAssemblySection key={`${record.record_id}:${record.active_revision_id}`} record={record} />
 
         {/* Metrics */}
         <section>

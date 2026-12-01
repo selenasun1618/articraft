@@ -76,6 +76,20 @@ class RecordSummaryResponse(BaseModel):
     has_cost: bool = False
 
 
+class BrickOwlWishlistItem(BaseModel):
+    boid: str
+    qty: str
+
+
+class RecordBrickOwlResponse(BaseModel):
+    revision_id: str
+    fingerprint: str
+    pieces: int
+    stock_verified: bool = False
+    items: list[BrickOwlWishlistItem] = Field(default_factory=list)
+    unavailable_reason: str | None = None
+
+
 class RecordBrowseFacetsResponse(BaseModel):
     models: list[str] = Field(default_factory=list)
     sdk_packages: list[str] = Field(default_factory=list)

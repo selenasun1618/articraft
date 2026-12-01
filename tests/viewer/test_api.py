@@ -2,9 +2,11 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import pytest
 from fastapi.testclient import TestClient
 
 from storage.library_manifest import rebuild_manifest
+from storage.materialize import sha256_file
 from storage.repo import StorageRepo
 from storage.revisions import INITIAL_REVISION_ID, revision_artifacts_payload
 from viewer.api.app import create_app
@@ -65,6 +67,111 @@ def _client(tmp_path: Path) -> tuple[TestClient, StorageRepo]:
     repo = StorageRepo(tmp_path)
     repo.ensure_layout()
     return TestClient(create_app(repo_root=tmp_path)), repo
+
+
+@pytest.fixture
+def lego_wishlist_record(tmp_path: Path) -> tuple[TestClient, StorageRepo, Path]:
+    client, repo = _client(tmp_path)
+    _write_record(repo, "rec_lego", title="LEGO assembly")
+    revision_dir = repo.layout.record_revision_dir("rec_lego", INITIAL_REVISION_ID)
+    lego_dir = revision_dir / "lego"
+    repo.write_json(
+        lego_dir / "bom.json",
+        {
+            "fingerprint": "assembly-1",
+            "source_sha256": sha256_file(revision_dir / "model.py"),
+            "pieces": 6,
+            "parts": [
+                {"part": "3001", "color_id": 4, "color": "Red", "quantity": 3},
+                {"part": "3001", "color_id": 1, "color": "Blue", "quantity": 2},
+                {"part": "3001a", "color_id": 4, "color": "Red", "quantity": 1},
+            ],
+        },
+    )
+    repo.write_json(
+        lego_dir / "stock.json",
+        {
+            "fingerprint": "assembly-1",
+            "passed": False,
+            "checks": [
+                {"part": "3001", "color_id": 1, "required": 2, "brick_owl_id": "771344-23"},
+                {"part": "3001a", "color_id": 4, "required": 1, "brick_owl_id": "771344-5"},
+                {"part": "3001", "color_id": 4, "required": 3, "brick_owl_id": "771344-5"},
+            ],
+        },
+    )
+    return client, repo, lego_dir
+
+
+def test_brick_owl_wishlist_preserves_colors_and_quantities(lego_wishlist_record) -> None:
+    client, _, _ = lego_wishlist_record
+
+    response = client.get("/api/records/rec_lego/lego/brick-owl")
+
+    assert response.status_code == 200
+    assert response.headers["cache-control"] == "no-store"
+    assert response.json() == {
+        "revision_id": INITIAL_REVISION_ID,
+        "fingerprint": "assembly-1",
+        "pieces": 6,
+        "stock_verified": False,
+        "items": [{"boid": "771344-5", "qty": "4"}, {"boid": "771344-23", "qty": "2"}],
+        "unavailable_reason": None,
+    }
+
+
+def test_brick_owl_wishlist_rejects_stale_bom(lego_wishlist_record) -> None:
+    client, _, lego_dir = lego_wishlist_record
+    (lego_dir.parent / "model.py").write_text("# changed model\n", encoding="utf-8")
+
+    response = client.get("/api/records/rec_lego/lego/brick-owl")
+
+    assert response.status_code == 404
+    assert client.get("/api/records/rec_lego/files/lego/bom.json").status_code == 404
+
+
+@pytest.mark.parametrize("check_change", [{"brick_owl_id": None}, {"required": 1}])
+def test_brick_owl_wishlist_blocks_incomplete_mapping(lego_wishlist_record, check_change) -> None:
+    client, repo, lego_dir = lego_wishlist_record
+    stock_path = lego_dir / "stock.json"
+    stock = repo.read_json(stock_path)
+    stock["checks"][0].update(check_change)
+    repo.write_json(stock_path, stock)
+
+    response = client.get("/api/records/rec_lego/lego/brick-owl")
+
+    assert response.status_code == 200
+    assert response.json()["items"] == []
+    assert (
+        response.json()["unavailable_reason"] == "Brick Owl mapping is unavailable for 3001 (Blue)."
+    )
+
+
+def test_brick_owl_wishlist_rejects_mismatched_fingerprint(lego_wishlist_record) -> None:
+    client, repo, lego_dir = lego_wishlist_record
+    stock_path = lego_dir / "stock.json"
+    stock = repo.read_json(stock_path)
+    stock["fingerprint"] = "previous-assembly"
+    repo.write_json(stock_path, stock)
+
+    response = client.get("/api/records/rec_lego/lego/brick-owl")
+
+    assert response.status_code == 200
+    assert response.json()["items"] == []
+    assert (
+        response.json()["unavailable_reason"]
+        == "Brick Owl mappings are unavailable for this revision."
+    )
+
+
+def test_brick_owl_wishlist_rejects_incorrect_total(lego_wishlist_record) -> None:
+    client, repo, lego_dir = lego_wishlist_record
+    bom_path = lego_dir / "bom.json"
+    bom = repo.read_json(bom_path)
+    bom["pieces"] = 5
+    repo.write_json(bom_path, bom)
+
+    assert client.get("/api/records/rec_lego/lego/brick-owl").status_code == 422
 
 
 def test_bootstrap_and_browse_records_from_manifest(tmp_path: Path) -> None:
