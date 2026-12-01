@@ -119,8 +119,11 @@ class LegoRuntime:
 
     def render_assembly(self) -> tuple[dict, Path]:
         assembly = self.assembly()
-        image = self.artifacts / "render.png"
-        render_png(assembly.visuals, image, 1000)
+        # A prior image remains readable by Codex after it edits the current model.
+        image = self.artifacts / "previews" / f"assembly-{assembly.fingerprint}.png"
+        if not image.exists():
+            render_png(assembly.visuals, image, 1000)
+        write_atomic(self.artifacts / "render.png", image.read_bytes())
         self.rendered_fingerprint = assembly.fingerprint
         return {"image": "lego/render.png", "parts": assembly.bom()}, image
 

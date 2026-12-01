@@ -15,6 +15,7 @@ TEXT_MEDIA_TYPES = {
 
 MEDIA_TYPE_MAP = {
     **TEXT_MEDIA_TYPES,
+    ".png": "image/png",
     ".glb": "model/gltf-binary",
     ".gltf": "model/gltf+json",
     ".stl": "model/stl",

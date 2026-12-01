@@ -9,6 +9,7 @@ from typing import Any, Callable, Optional
 
 from agent.harness import build_openai_prompt_cache_settings
 from agent.prompts import load_sdk_docs_reference, load_system_prompt_text
+from agent.prompts.loader import LEGO_PROMPT_PATH
 from agent.providers.factory import (
     ProviderConfig,
     create_provider_client,
@@ -18,6 +19,7 @@ from agent.tools import (
     build_first_turn_messages as _build_first_turn_messages,
 )
 from agent.tools import build_tool_registry
+from articraft.lego.runtime import LegoRuntime, LegoSettings
 from articraft.values import ProviderName
 
 
@@ -34,6 +36,13 @@ def build_provider_payload_preview(
     tool_registry_builder: Callable[..., Any] = build_tool_registry,
 ) -> dict:
     repo_root = Path(__file__).resolve().parents[1]
+    provider_norm = normalize_provider_name(provider)
+    tool_options = {}
+    if provider_norm == ProviderName.CODEX_CLI.value:
+        system_prompt_path = str(LEGO_PROMPT_PATH)
+        tool_options["lego_runtime"] = LegoRuntime(
+            LegoSettings.from_root(repo_root, repo_root / "data"), repo_root / "model.py"
+        )
 
     _, system_prompt = load_system_prompt_text(
         system_prompt_path,
@@ -51,9 +60,10 @@ def build_provider_payload_preview(
         sdk_docs_context=docs,
         provider=provider,
     )
-    tools = tool_registry_builder(provider, sdk_package=sdk_package).get_tool_schemas()
+    tools = tool_registry_builder(
+        provider, sdk_package=sdk_package, **tool_options
+    ).get_tool_schemas()
 
-    provider_norm = normalize_provider_name(provider)
     prompt_cache_key: str | None = None
     prompt_cache_retention: str | None = None
     if provider_norm == ProviderName.OPENAI.value:

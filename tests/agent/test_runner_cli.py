@@ -51,6 +51,8 @@ def test_runner_dump_provider_payload_supports_sdk(
         [
             "--prompt",
             "test prompt",
+            "--provider",
+            "openai",
             "--dump-provider-payload",
         ]
     )
@@ -223,7 +225,7 @@ def test_runner_dump_provider_payload_uses_openai_env_defaults(
     assert payload["reasoning"]["effort"] == "xhigh"
 
 
-def test_runner_infers_provider_from_env_default_model(
+def test_runner_defaults_to_internal_codex_lego_tools(
     monkeypatch: pytest.MonkeyPatch,
     tmp_path: Path,
     capsys: pytest.CaptureFixture[str],
@@ -231,10 +233,10 @@ def test_runner_infers_provider_from_env_default_model(
     repo_root = tmp_path / "repo"
     repo_root.mkdir()
     (repo_root / ".env").write_text(
-        "ARTICRAFT_MODEL=gemini-3-flash-preview\nARTICRAFT_THINKING_LEVEL=high\n",
+        "ARTICRAFT_CODEX_MODEL=gpt-6.2-sol\nARTICRAFT_THINKING_LEVEL=high\n",
         encoding="utf-8",
     )
-    monkeypatch.delenv("ARTICRAFT_MODEL", raising=False)
+    monkeypatch.delenv("ARTICRAFT_CODEX_MODEL", raising=False)
     monkeypatch.delenv("ARTICRAFT_THINKING_LEVEL", raising=False)
 
     exit_code = runner.main(
@@ -249,9 +251,10 @@ def test_runner_infers_provider_from_env_default_model(
 
     assert exit_code == 0
     payload = json.loads(capsys.readouterr().out)
-    assert payload["model"] == "gemini-3-flash-preview"
-    assert "contents" in payload
-    assert "reasoning" not in payload
+    assert payload["model"] == "gpt-6.2-sol"
+    assert payload["transport"] == "codex-cli"
+    assert "lego_prepare_part" in payload["prompt"]
+    assert "Articraft LEGO designer" in payload["prompt"]
 
 
 def test_runner_rejects_invalid_env_thinking_level(

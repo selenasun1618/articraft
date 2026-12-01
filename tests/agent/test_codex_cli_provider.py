@@ -40,7 +40,7 @@ def test_codex_cli_prompt_resolution_and_payload_preview() -> None:
     assert codex_cli_resolved.name == CODEX_CLI_DESIGNER_PROMPT_NAME
 
     payload = build_provider_payload_preview(
-        "a pair of scissors",
+        "a LEGO bridge",
         provider="codex-cli",
         model_id="codex/gpt-5.5",
         thinking_level="high",
@@ -48,11 +48,9 @@ def test_codex_cli_prompt_resolution_and_payload_preview() -> None:
     )
 
     assert payload["transport"] == "codex-cli"
-    assert "Codex CLI behind Articraft's internal harness" in payload["prompt"]
-    assert (
-        "Available tools: `read_file`, `apply_patch`, `replace`, `write_file`, `compile_model`, `probe_model`, and `find_examples`."
-        in payload["prompt"]
-    )
+    assert "Articraft LEGO designer" in payload["prompt"]
+    assert "lego_prepare_part" in payload["prompt"]
+    assert "lego_render_assembly" in payload["prompt"]
 
 
 def test_codex_cli_request_preview_describes_subprocess_transport() -> None:

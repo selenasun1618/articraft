@@ -18,22 +18,12 @@ from articraft.config import default_model_from_env, default_thinking_level_from
 from articraft.values import PROVIDER_VALUES, THINKING_LEVEL_VALUE_SET, THINKING_LEVEL_VALUES
 from cli import compile_record as compile_record_cli
 from cli import env as env_cli
-from cli import external as external_cli
 from cli.common import add_data_dir_argument, resolve_data_dir, storage_repo_from_args
 from storage.data_validation import validate_data_format
 from storage.identifiers import validate_category_slug, validate_record_id
 from storage.library_manifest import rebuild_manifest, remove_record, upsert_record
 from storage.records import RecordStore
 from storage.repo import StorageRepo
-
-SUCCESSOR_REPOSITORY_URL = "https://github.com/articraftresearch/Articraft"
-
-
-def _print_superseded_notice() -> None:
-    print(
-        f"Notice: This Articraft package has been superseded. Use {SUCCESSOR_REPOSITORY_URL}",
-        file=sys.stderr,
-    )
 
 
 def _add_repo_root(parser: argparse.ArgumentParser) -> None:
@@ -418,13 +408,10 @@ def _run_library(args: argparse.Namespace) -> int:
     return 1
 
 
-def _external(args: argparse.Namespace) -> int:
-    external_args = list(args.external_args) or ["--help"]
-    return external_cli.main([*_storage_forward_args(args), *external_args])
-
-
 def _build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="articraft")
+    parser = argparse.ArgumentParser(
+        prog="articraft", description="Build and verify LEGO assemblies."
+    )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     init = subparsers.add_parser("init", help="Initialize local Articraft storage and env.")
@@ -523,12 +510,6 @@ def _build_parser() -> argparse.ArgumentParser:
     set_category.add_argument("category")
     set_category.set_defaults(func=_run_library)
 
-    external = subparsers.add_parser(
-        "external", help="External agent authoring commands.", add_help=False
-    )
-    _add_repo_root(external)
-    external.add_argument("external_args", nargs=argparse.REMAINDER)
-    external.set_defaults(func=_external)
     return parser
 
 

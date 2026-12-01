@@ -63,6 +63,8 @@ def test_audit_requires_latest_render_and_rejects_edits(lego_revision: LegoRunti
         lego_revision.audit_assembly(for_completion=True)
     lego_revision.invalidate()
     assert not (lego_revision.artifacts / "stock.json").exists()
+    assert not (lego_revision.artifacts / "render.png").exists()
+    assert image.is_file()
 
 
 def test_audit_rejects_modified_managed_mesh(lego_revision: LegoRuntime):
@@ -112,4 +114,5 @@ def test_codex_lego_registry_returns_render_attachment(lego_revision: LegoRuntim
         "role": "user",
         "content": [{"type": "input_image", "image_path": result.image_path}],
     }
-    assert _image_paths_from_messages([message]) == [str(lego_revision.artifacts / "render.png")]
+    assert _image_paths_from_messages([message]) == [result.image_path]
+    assert Path(result.image_path).name.startswith("assembly-")

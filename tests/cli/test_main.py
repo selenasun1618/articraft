@@ -55,18 +55,18 @@ def _write_record(repo: StorageRepo, record_id: str = "rec_lamp") -> None:
     )
 
 
-def test_cli_prints_superseded_notice(capsys: pytest.CaptureFixture[str]) -> None:
+def test_cli_describes_lego_workflow(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as exc_info:
         articraft_cli.main(["--help"])
 
     assert exc_info.value.code == 0
-    assert articraft_cli.SUCCESSOR_REPOSITORY_URL in capsys.readouterr().err
+    assert "Build and verify LEGO assemblies" in capsys.readouterr().out
 
 
 @pytest.mark.parametrize(
     ("argv", "expected_fragments"),
     [
-        (["--help"], ("generate", "draft", "library", "external")),
+        (["--help"], ("generate", "draft", "library", "LEGO")),
         (["library", "--help"], ("check", "rebuild-manifest", "set-category")),
         (["compile", "--help"], ("--target", "--validate")),
         (["viewer", "--help"], ("--dev", "--host", "--target")),

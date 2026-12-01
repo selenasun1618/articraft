@@ -17,6 +17,7 @@ DEEPSEEK_DESIGNER_PROMPT_NAME = "designer_system_prompt_deepseek.txt"
 PROMPTS_ROOT = Path(__file__).resolve().parent
 GENERATED_PROMPTS_DIR = PROMPTS_ROOT / "generated"
 SECTIONS_DIR = PROMPTS_ROOT / "sections"
+LEGO_PROMPT_PATH = SECTIONS_DIR / "lego.md"
 
 
 def normalize_sdk_package(sdk_package: str) -> str:

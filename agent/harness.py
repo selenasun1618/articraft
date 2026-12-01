@@ -27,6 +27,7 @@ from agent.prompts import (
 from agent.prompts import (
     normalize_sdk_package as _normalize_sdk_package,
 )
+from agent.prompts.loader import LEGO_PROMPT_PATH
 from agent.providers.anthropic import AnthropicLLM
 from agent.providers.base import ProviderClient
 from agent.providers.codex_cli import CodexCliLLM
@@ -281,7 +282,7 @@ class ArticraftAgent:
         )
 
         if lego_runtime is not None:
-            system_prompt_path = str(Path(__file__).parent / "prompts" / "sections" / "lego.md")
+            system_prompt_path = str(LEGO_PROMPT_PATH)
         (
             self.loaded_system_prompt_path,
             base_system_prompt,
